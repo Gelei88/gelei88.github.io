@@ -1,0 +1,6963 @@
+{
+  "pipeline_id": "v2-noground",
+  "pipeline_version": "2026-12-04",
+  "ocr_engine": "MacB PP-OCRv6",
+  "pages": [
+    {
+      "writer": "A",
+      "key": "A-10",
+      "page_num": 10,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 127,
+      "point_count": 3920,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 6.48,
+      "paper": "assets/A-10-paper.jpg",
+      "answers": [
+        {
+          "id": "Q1",
+          "type": "答案区",
+          "question_number": 1,
+          "bbox": [
+            453.3,
+            154.2,
+            534.6888,
+            219.3888
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q2",
+          "type": "答案区",
+          "question_number": 2,
+          "bbox": [
+            377.8,
+            463.0333,
+            459.1888,
+            528.2221
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q3",
+          "type": "答案区",
+          "question_number": 3,
+          "bbox": [
+            337.8,
+            567.5333,
+            419.1888,
+            632.7221
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q4",
+          "type": "答案区",
+          "question_number": 4,
+          "bbox": [
+            58.8,
+            672.0333,
+            140.1888,
+            737.2221
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        },
+        {
+          "id": "Q5",
+          "type": "答案区",
+          "question_number": 5,
+          "bbox": [
+            211.3,
+            760.0333,
+            292.6888,
+            825.2221
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        }
+      ],
+      "masked_answer_points": 380,
+      "pipeline_input_stroke_count": 119,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            260.9,
+            152.3,
+            379.8,
+            156.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            75.7,
+            762.9,
+            127.4,
+            764.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            262.1,
+            494.9,
+            322.9,
+            497.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            237.8,
+            570.5,
+            334.9,
+            574.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            67.3,
+            775.4,
+            116.6,
+            778.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            140.9,
+            798.3,
+            199.4,
+            802.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            124.8,
+            605.9,
+            172.3,
+            610.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            191.9,
+            191.1,
+            249.5,
+            193.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            452.8,
+            586.6,
+            494.1,
+            590.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 0.988,
+          "bbox": [
+            229.0,
+            701.4,
+            278.3,
+            703.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "斜线",
+          "conf": 0.986,
+          "bbox": [
+            228.7,
+            703.0,
+            233.8,
+            729.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "斜线",
+          "conf": 0.982,
+          "bbox": [
+            262.7,
+            726.9,
+            264.5,
+            730.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "点",
+          "conf": 0.98,
+          "bbox": [
+            325.5,
+            494.8,
+            325.9,
+            496.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "点",
+          "conf": 0.971,
+          "bbox": [
+            395.6,
+            765.0,
+            396.1,
+            765.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "斜线",
+          "conf": 0.964,
+          "bbox": [
+            252.5,
+            704.3,
+            253.5,
+            717.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 0.958,
+          "bbox": [
+            299.0,
+            765.0,
+            396.1,
+            768.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "斜线",
+          "conf": 0.955,
+          "bbox": [
+            243.9,
+            721.1,
+            245.9,
+            731.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "点",
+          "conf": 0.952,
+          "bbox": [
+            492.8,
+            697.9,
+            493.0,
+            698.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            343.0,
+            172.1,
+            370.0,
+            189.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "勾",
+          "conf": 1.0,
+          "bbox": [
+            329.9,
+            725.0,
+            363.6,
+            744.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            297.7,
+            654.7,
+            376.9,
+            679.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "圈",
+          "conf": 0.997,
+          "bbox": [
+            116.0,
+            583.3,
+            141.4,
+            609.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "圈",
+          "conf": 0.995,
+          "bbox": [
+            109.7,
+            781.2,
+            137.3,
+            805.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "圈",
+          "conf": 0.994,
+          "bbox": [
+            165.0,
+            776.0,
+            194.6,
+            799.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "圈",
+          "conf": 0.99,
+          "bbox": [
+            213.6,
+            478.5,
+            239.8,
+            502.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "勾",
+          "conf": 0.982,
+          "bbox": [
+            482.5,
+            626.8,
+            492.3,
+            633.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "勾",
+          "conf": 0.966,
+          "bbox": [
+            252.4,
+            732.2,
+            268.9,
+            740.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "圈",
+          "conf": 0.933,
+          "bbox": [
+            114.5,
+            477.5,
+            134.2,
+            492.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "圈",
+          "conf": 0.924,
+          "bbox": [
+            140.2,
+            677.0,
+            170.9,
+            699.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "叉",
+          "conf": 0.923,
+          "bbox": [
+            474.2,
+            626.8,
+            487.6,
+            635.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "勾",
+          "conf": 0.921,
+          "bbox": [
+            298.2,
+            666.1,
+            348.5,
+            678.2
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            261.3,
+            156.4151,
+            299.7912,
+            195.48950000000002
+          ],
+          "image_url": "assets/A-10-H01.png",
+          "ocr_text": "1342",
+          "ocr_score": 0.8906,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            459.1888,
+            496.2911,
+            535.5336,
+            538.8647000000001
+          ],
+          "image_url": "assets/A-10-H02.png",
+          "ocr_text": "t\n1x41\n1312\n2\n02\n003",
+          "ocr_score": 0.9097,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            419.86560000000003,
+            568.2191,
+            542.4672,
+            698.8559
+          ],
+          "image_url": "assets/A-10-H03.png",
+          "ocr_text": "1045) 807\n7315\nS",
+          "ocr_score": 0.721,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            207.3216,
+            690.4967,
+            301.6704,
+            740.5223
+          ],
+          "image_url": "assets/A-10-H04.png",
+          "ocr_text": "4\n210\n10",
+          "ocr_score": 0.8994,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/A-10-ink.png",
+      "counts": {
+        "symbols_auto": 18,
+        "symbols_review": 13,
+        "handwriting_blocks": 4,
+        "answer_regions": 5
+      }
+    },
+    {
+      "writer": "A",
+      "key": "A-11",
+      "page_num": 11,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 83,
+      "point_count": 2520,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 6.48,
+      "paper": "assets/A-11-paper.jpg",
+      "answers": [
+        {
+          "id": "Q6",
+          "type": "答案区",
+          "question_number": 6,
+          "bbox": [
+            332.3,
+            128.2,
+            413.6888,
+            193.3888
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q7",
+          "type": "答案区",
+          "question_number": 7,
+          "bbox": [
+            381.8,
+            216.2,
+            463.1888,
+            281.3888
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        },
+        {
+          "id": "Q8",
+          "type": "答案区",
+          "question_number": 8,
+          "bbox": [
+            388.8,
+            461.0333,
+            470.1888,
+            526.2221
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        }
+      ],
+      "masked_answer_points": 215,
+      "pipeline_input_stroke_count": 80,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            233.7,
+            231.3,
+            294.3,
+            233.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            105.3,
+            232.9,
+            199.0,
+            237.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            125.9,
+            147.1,
+            167.3,
+            149.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            313.1,
+            434.7,
+            457.9,
+            437.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            151.5,
+            128.6,
+            287.3,
+            134.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            278.9,
+            251.4,
+            377.6,
+            254.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            109.5,
+            250.2,
+            177.8,
+            255.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            139.7,
+            498.4,
+            166.0,
+            502.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            442.0,
+            139.0,
+            506.2,
+            140.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            172.8,
+            179.5,
+            204.8,
+            183.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            324.1,
+            373.9,
+            465.0,
+            380.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.988,
+          "bbox": [
+            189.2,
+            163.5,
+            267.8,
+            168.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.984,
+          "bbox": [
+            271.1,
+            494.2,
+            304.0,
+            498.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "点",
+          "conf": 0.981,
+          "bbox": [
+            454.6,
+            438.9,
+            456.0,
+            439.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "点",
+          "conf": 0.945,
+          "bbox": [
+            279.0,
+            160.5,
+            279.4,
+            161.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "点",
+          "conf": 0.933,
+          "bbox": [
+            302.8,
+            231.1,
+            304.1,
+            232.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            90.6,
+            477.5,
+            128.8,
+            503.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            302.7,
+            478.4,
+            339.0,
+            502.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            253.1,
+            234.3,
+            311.2,
+            262.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            293.6,
+            128.7,
+            332.3,
+            151.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "圈",
+          "conf": 0.991,
+          "bbox": [
+            170.9,
+            478.5,
+            208.6,
+            503.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "勾",
+          "conf": 0.964,
+          "bbox": [
+            309.7,
+            144.0,
+            332.3,
+            152.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "圈",
+          "conf": 0.96,
+          "bbox": [
+            170.6,
+            194.6,
+            228.8,
+            212.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "圈",
+          "conf": 0.956,
+          "bbox": [
+            110.5,
+            146.8,
+            151.6,
+            172.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "圈",
+          "conf": 0.939,
+          "bbox": [
+            243.5,
+            477.3,
+            264.2,
+            504.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "勾",
+          "conf": 0.915,
+          "bbox": [
+            373.3,
+            492.2,
+            388.8,
+            497.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "叉",
+          "conf": 0.901,
+          "bbox": [
+            196.6,
+            166.7,
+            224.9,
+            181.7
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            146.5392,
+            158.22949999999997,
+            212.82960000000003,
+            211.3655
+          ],
+          "image_url": "assets/A-11-H01.png",
+          "ocr_text": "8\n95/1.26",
+          "ocr_score": 0.8683,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            167.72880000000004,
+            252.83750000000003,
+            306.8544,
+            330.0791
+          ],
+          "image_url": "assets/A-11-H02.png",
+          "ocr_text": "05548\nD O.",
+          "ocr_score": 0.8917,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            197.14800000000002,
+            544.8911,
+            258.8376,
+            573.7919
+          ],
+          "image_url": "assets/A-11-H03.png",
+          "ocr_text": "25674",
+          "ocr_score": 1.0,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/A-11-ink.png",
+      "counts": {
+        "symbols_auto": 16,
+        "symbols_review": 11,
+        "handwriting_blocks": 3,
+        "answer_regions": 3
+      }
+    },
+    {
+      "writer": "A",
+      "key": "A-25",
+      "page_num": 25,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 84,
+      "point_count": 2547,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 6.48,
+      "paper": "assets/A-25-paper.jpg",
+      "answers": [
+        {
+          "id": "Q16",
+          "type": "答案区",
+          "question_number": 16,
+          "bbox": [
+            300.8,
+            283.2,
+            382.1888,
+            348.3888
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        },
+        {
+          "id": "Q17",
+          "type": "答案区",
+          "question_number": 17,
+          "bbox": [
+            350.3,
+            546.7,
+            431.6888,
+            611.8888
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        },
+        {
+          "id": "Q18",
+          "type": "答案区",
+          "question_number": 18,
+          "bbox": [
+            332.3,
+            651.2,
+            413.6888,
+            716.3888
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        }
+      ],
+      "masked_answer_points": 244,
+      "pipeline_input_stroke_count": 79,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            76.8,
+            673.1,
+            202.9,
+            676.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            117.6,
+            581.6,
+            179.6,
+            587.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            226.1,
+            690.4,
+            270.7,
+            692.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            96.6,
+            319.7,
+            135.3,
+            321.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            267.8,
+            297.9,
+            300.8,
+            299.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            113.8,
+            686.1,
+            157.6,
+            689.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            487.9,
+            655.8,
+            572.0,
+            658.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 0.995,
+          "bbox": [
+            236.1,
+            318.7,
+            300.8,
+            321.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            293.2,
+            683.1,
+            332.3,
+            691.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 0.988,
+          "bbox": [
+            267.7,
+            276.5,
+            306.8,
+            278.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.987,
+          "bbox": [
+            202.9,
+            672.6,
+            214.1,
+            674.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.97,
+          "bbox": [
+            278.1,
+            581.0,
+            299.1,
+            583.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.912,
+          "bbox": [
+            138.6,
+            736.8,
+            243.4,
+            751.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            164.0,
+            618.1,
+            195.6,
+            642.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "圈",
+          "conf": 0.995,
+          "bbox": [
+            288.6,
+            668.3,
+            332.3,
+            688.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "圈",
+          "conf": 0.977,
+          "bbox": [
+            308.5,
+            566.7,
+            344.3,
+            589.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "圈",
+          "conf": 0.916,
+          "bbox": [
+            157.7,
+            293.0,
+            193.8,
+            326.9
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            417.0792,
+            254.00390000000004,
+            498.72720000000004,
+            325.8023
+          ],
+          "image_url": "assets/A-25-H01.png",
+          "ocr_text": "5\n14\n8000\n1362",
+          "ocr_score": 0.8601,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            415.8268499999995,
+            521.8871,
+            554.9088,
+            558.6935000000001
+          ],
+          "image_url": "assets/A-25-H02.png",
+          "ocr_text": "3.9",
+          "ocr_score": 0.9029,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            503.06880000000007,
+            450.4775,
+            585.4296,
+            492.40310000000005
+          ],
+          "image_url": "assets/A-25-H03.png",
+          "ocr_text": "57000\n1732",
+          "ocr_score": 0.9999,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            163.776,
+            722.4431000000001,
+            212.5704,
+            772.9223
+          ],
+          "image_url": "assets/A-25-H04.png",
+          "ocr_text": "-617\n2251",
+          "ocr_score": 0.965,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            481.29600000000005,
+            663.4103,
+            539.2272,
+            707.6039
+          ],
+          "image_url": "assets/A-25-H05.png",
+          "ocr_text": "1634\n617",
+          "ocr_score": 0.9909,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/A-25-ink.png",
+      "counts": {
+        "symbols_auto": 13,
+        "symbols_review": 4,
+        "handwriting_blocks": 5,
+        "answer_regions": 3
+      }
+    },
+    {
+      "writer": "A",
+      "key": "A-29",
+      "page_num": 29,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 247,
+      "point_count": 6337,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 6.48,
+      "paper": "assets/A-29-paper.jpg",
+      "answers": [
+        {
+          "id": "Q1",
+          "type": "答案区",
+          "question_number": 1,
+          "bbox": [
+            58.8,
+            134.7,
+            140.1888,
+            199.8888
+          ],
+          "student_answer": "A",
+          "question_answer": "A"
+        },
+        {
+          "id": "Q2",
+          "type": "答案区",
+          "question_number": 2,
+          "bbox": [
+            58.8,
+            239.2,
+            140.1888,
+            304.3888
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        },
+        {
+          "id": "Q3",
+          "type": "答案区",
+          "question_number": 3,
+          "bbox": [
+            299.3,
+            343.7,
+            380.6888,
+            408.8888
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        },
+        {
+          "id": "Q4",
+          "type": "答案区",
+          "question_number": 4,
+          "bbox": [
+            427.3,
+            612.5333,
+            508.6888,
+            677.7221
+          ],
+          "student_answer": "A",
+          "question_answer": "A"
+        },
+        {
+          "id": "Q5",
+          "type": "答案区",
+          "question_number": 5,
+          "bbox": [
+            343.3,
+            717.0333,
+            424.6888,
+            782.2221
+          ],
+          "student_answer": "D",
+          "question_answer": "C"
+        }
+      ],
+      "masked_answer_points": 667,
+      "pipeline_input_stroke_count": 225,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            149.7,
+            117.5,
+            208.0,
+            122.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            453.6,
+            228.5,
+            541.4,
+            231.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            285.7,
+            134.3,
+            339.8,
+            139.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            267.8,
+            651.3,
+            311.4,
+            654.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            252.9,
+            754.6,
+            343.3,
+            758.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            416.3,
+            136.1,
+            466.8,
+            139.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            424.7,
+            718.5,
+            552.9,
+            724.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            301.3,
+            759.3,
+            315.0,
+            777.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            229.4,
+            242.5,
+            281.5,
+            244.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            313.7,
+            723.1,
+            343.3,
+            724.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            442.5,
+            365.7,
+            487.7,
+            366.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            496.1,
+            257.7,
+            533.5,
+            260.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            352.6,
+            256.3,
+            452.7,
+            258.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            482.3,
+            778.2,
+            534.4,
+            780.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "斜线",
+          "conf": 0.997,
+          "bbox": [
+            175.1,
+            656.0,
+            190.7,
+            678.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            380.7,
+            362.6,
+            395.8,
+            365.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "横线",
+          "conf": 0.994,
+          "bbox": [
+            151.7,
+            718.7,
+            314.3,
+            723.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "横线",
+          "conf": 0.994,
+          "bbox": [
+            336.1,
+            646.4,
+            390.0,
+            652.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "横线",
+          "conf": 0.993,
+          "bbox": [
+            496.1,
+            749.8,
+            532.2,
+            750.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "斜线",
+          "conf": 0.993,
+          "bbox": [
+            481.4,
+            749.7,
+            489.3,
+            773.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "横线",
+          "conf": 0.992,
+          "bbox": [
+            210.6,
+            380.0,
+            291.6,
+            382.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "斜线",
+          "conf": 0.992,
+          "bbox": [
+            188.3,
+            813.5,
+            192.3,
+            834.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "横线",
+          "conf": 0.99,
+          "bbox": [
+            427.3,
+            149.9,
+            488.8,
+            156.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "斜线",
+          "conf": 0.99,
+          "bbox": [
+            220.4,
+            764.5,
+            229.3,
+            785.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "斜线",
+          "conf": 0.976,
+          "bbox": [
+            511.4,
+            783.4,
+            515.3,
+            793.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "斜线",
+          "conf": 0.97,
+          "bbox": [
+            257.0,
+            760.2,
+            267.1,
+            780.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "点",
+          "conf": 0.965,
+          "bbox": [
+            544.5,
+            232.6,
+            545.4,
+            233.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "斜线",
+          "conf": 0.962,
+          "bbox": [
+            508.3,
+            759.1,
+            509.6,
+            770.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "斜线",
+          "conf": 0.953,
+          "bbox": [
+            176.1,
+            815.0,
+            177.4,
+            830.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "斜线",
+          "conf": 0.939,
+          "bbox": [
+            349.3,
+            819.5,
+            349.7,
+            826.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "斜线",
+          "conf": 0.925,
+          "bbox": [
+            239.4,
+            768.5,
+            239.9,
+            777.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S32",
+          "symbol_type": "斜线",
+          "conf": 0.916,
+          "bbox": [
+            261.7,
+            658.6,
+            263.2,
+            684.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S33",
+          "symbol_type": "勾",
+          "conf": 1.0,
+          "bbox": [
+            321.1,
+            296.6,
+            346.1,
+            313.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S34",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            114.2,
+            362.6,
+            138.4,
+            383.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S35",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            65.3,
+            681.7,
+            109.5,
+            709.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S36",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            165.5,
+            807.3,
+            200.6,
+            834.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S37",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            305.3,
+            627.5,
+            333.6,
+            659.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S38",
+          "symbol_type": "圈",
+          "conf": 0.998,
+          "bbox": [
+            213.5,
+            345.4,
+            240.5,
+            368.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S39",
+          "symbol_type": "圈",
+          "conf": 0.998,
+          "bbox": [
+            340.6,
+            133.5,
+            391.5,
+            155.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S40",
+          "symbol_type": "叉",
+          "conf": 0.995,
+          "bbox": [
+            209.8,
+            770.5,
+            219.4,
+            781.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S41",
+          "symbol_type": "叉",
+          "conf": 0.987,
+          "bbox": [
+            162.7,
+            662.7,
+            170.5,
+            675.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S42",
+          "symbol_type": "圈",
+          "conf": 0.98,
+          "bbox": [
+            316.8,
+            812.6,
+            359.2,
+            831.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S43",
+          "symbol_type": "圈",
+          "conf": 0.933,
+          "bbox": [
+            157.2,
+            361.5,
+            190.6,
+            381.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S44",
+          "symbol_type": "圈",
+          "conf": 0.927,
+          "bbox": [
+            473.0,
+            230.1,
+            491.5,
+            259.3
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            234.0192,
+            158.68310000000002,
+            321.6288,
+            197.49830000000003
+          ],
+          "image_url": "assets/A-29-H01.png",
+          "ocr_text": "32.3-22.7",
+          "ocr_score": 0.9678,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            124.75415555555563,
+            238.5815,
+            148.35360000000003,
+            257.33538235294117
+          ],
+          "image_url": "assets/A-29-H02.png",
+          "ocr_text": "—5",
+          "ocr_score": 0.5304,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            328.1736,
+            228.2135,
+            367.24800000000005,
+            250.6991
+          ],
+          "image_url": "assets/A-29-H03.png",
+          "ocr_text": "不8",
+          "ocr_score": 0.4871,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            390.7704,
+            266.51030000000003,
+            447.4056,
+            288.5423
+          ],
+          "image_url": "assets/A-29-H04.png",
+          "ocr_text": "28.9+.",
+          "ocr_score": 0.9857,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            429.456,
+            366.49670000000003,
+            555.8808,
+            426.3071
+          ],
+          "image_url": "assets/A-29-H05.png",
+          "ocr_text": "-26x-24.4%\n-50.\n0.53",
+          "ocr_score": 0.9512,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H06",
+          "type": "handwriting_block",
+          "bbox": [
+            222.1608,
+            380.3639,
+            287.4792,
+            417.2351
+          ],
+          "image_url": "assets/A-29-H06.png",
+          "ocr_text": "易\n43121608",
+          "ocr_score": 0.9001,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H07",
+          "type": "handwriting_block",
+          "bbox": [
+            68.3904,
+            467.1311,
+            131.7648,
+            525.8399000000001
+          ],
+          "image_url": "assets/A-29-H07.png",
+          "ocr_text": "923\n88\n88",
+          "ocr_score": 0.9994,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H08",
+          "type": "handwriting_block",
+          "bbox": [
+            155.74079999999998,
+            734.4311,
+            308.604,
+            784.2623
+          ],
+          "image_url": "assets/A-29-H08.png",
+          "ocr_text": "O\n8 0-90+0.7°",
+          "ocr_score": 0.7916,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H09",
+          "type": "handwriting_block",
+          "bbox": [
+            465.61440000000005,
+            739.0967,
+            537.1536,
+            837.5279
+          ],
+          "image_url": "assets/A-29-H09.png",
+          "ocr_text": "123195\n6.9",
+          "ocr_score": 0.9483,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H10",
+          "type": "handwriting_block",
+          "bbox": [
+            102.9936,
+            815.6903000000001,
+            155.1576,
+            832.7327
+          ],
+          "image_url": "assets/A-29-H10.png",
+          "ocr_text": "14.4+05",
+          "ocr_score": 0.9332,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H11",
+          "type": "handwriting_block",
+          "bbox": [
+            278.148,
+            804.5447,
+            344.9568,
+            844.0079
+          ],
+          "image_url": "assets/A-29-H11.png",
+          "ocr_text": "735",
+          "ocr_score": 0.9959,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/A-29-ink.png",
+      "counts": {
+        "symbols_auto": 32,
+        "symbols_review": 12,
+        "handwriting_blocks": 11,
+        "answer_regions": 5
+      }
+    },
+    {
+      "writer": "A",
+      "key": "A-30",
+      "page_num": 30,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 150,
+      "point_count": 3898,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 6.48,
+      "paper": "assets/A-30-paper.jpg",
+      "answers": [
+        {
+          "id": "Q6",
+          "type": "答案区",
+          "question_number": 6,
+          "bbox": [
+            431.3,
+            73.2,
+            512.6888,
+            138.3888
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        },
+        {
+          "id": "Q7",
+          "type": "答案区",
+          "question_number": 7,
+          "bbox": [
+            299.3,
+            144.7,
+            380.6888,
+            209.8888
+          ],
+          "student_answer": "A",
+          "question_answer": "A"
+        },
+        {
+          "id": "Q8",
+          "type": "答案区",
+          "question_number": 8,
+          "bbox": [
+            288.3,
+            232.7,
+            369.6888,
+            297.8888
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        },
+        {
+          "id": "Q9",
+          "type": "答案区",
+          "question_number": 9,
+          "bbox": [
+            322.8,
+            653.0393,
+            404.1888,
+            718.2281
+          ],
+          "student_answer": "A",
+          "question_answer": "A"
+        },
+        {
+          "id": "Q10",
+          "type": "答案区",
+          "question_number": 10,
+          "bbox": [
+            354.3,
+            724.5393,
+            435.6888,
+            789.7281
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        }
+      ],
+      "masked_answer_points": 561,
+      "pipeline_input_stroke_count": 135,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            218.9,
+            689.9,
+            320.7,
+            694.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            121.5,
+            269.2,
+            177.6,
+            272.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            111.5,
+            180.7,
+            151.4,
+            182.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            224.8,
+            270.5,
+            279.9,
+            273.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            369.7,
+            251.7,
+            405.2,
+            255.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            91.7,
+            688.4,
+            148.4,
+            692.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            458.9,
+            169.4,
+            500.3,
+            172.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            239.8,
+            183.0,
+            295.6,
+            186.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            478.6,
+            235.9,
+            554.0,
+            241.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "点",
+          "conf": 0.99,
+          "bbox": [
+            456.6,
+            715.6,
+            457.6,
+            717.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "斜线",
+          "conf": 0.99,
+          "bbox": [
+            221.3,
+            722.3,
+            227.2,
+            725.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.99,
+          "bbox": [
+            313.8,
+            103.1,
+            388.0,
+            110.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.989,
+          "bbox": [
+            195.3,
+            694.8,
+            232.9,
+            696.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 0.98,
+          "bbox": [
+            431.2,
+            712.9,
+            439.4,
+            714.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "横线",
+          "conf": 0.915,
+          "bbox": [
+            192.4,
+            717.8,
+            248.2,
+            725.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            119.8,
+            83.3,
+            153.1,
+            116.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "圈",
+          "conf": 0.995,
+          "bbox": [
+            109.9,
+            742.0,
+            150.7,
+            766.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "圈",
+          "conf": 0.964,
+          "bbox": [
+            109.7,
+            245.1,
+            140.2,
+            280.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "叉",
+          "conf": 0.952,
+          "bbox": [
+            435.0,
+            181.6,
+            445.2,
+            194.7
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            403.1472,
+            178.05830000000003,
+            433.08480000000003,
+            199.89590000000004
+          ],
+          "image_url": "assets/A-30-H01.png",
+          "ocr_text": "44.5",
+          "ocr_score": 0.9936,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            193.38960000000003,
+            283.1639,
+            325.5168,
+            397.2767
+          ],
+          "image_url": "assets/A-30-H02.png",
+          "ocr_text": "8.2+9%+0.7.\n18%\n9/1860",
+          "ocr_score": 0.9514,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            399.7128,
+            250.05110000000002,
+            494.83919999999995,
+            324.1175
+          ],
+          "image_url": "assets/A-30-H03.png",
+          "ocr_text": "15\n1181\n1775\n595",
+          "ocr_score": 0.9398,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            167.664,
+            687.2567,
+            296.616,
+            805.5815
+          ],
+          "image_url": "assets/A-30-H04.png",
+          "ocr_text": "2810意。\nO\n4.3-",
+          "ocr_score": 0.8385,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            417.4420071428571,
+            703.9103,
+            458.6808,
+            747.8447000000001
+          ],
+          "image_url": "assets/A-30-H05.png",
+          "ocr_text": "~1)",
+          "ocr_score": 0.5534,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/A-30-ink.png",
+      "counts": {
+        "symbols_auto": 15,
+        "symbols_review": 4,
+        "handwriting_blocks": 5,
+        "answer_regions": 5
+      }
+    },
+    {
+      "writer": "B",
+      "key": "B-04",
+      "page_num": 4,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 257,
+      "point_count": 6294,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 4.32,
+      "paper": "assets/B-04-paper.jpg",
+      "answers": [
+        {
+          "id": "Q18",
+          "type": "答案区",
+          "question_number": 18,
+          "bbox": [
+            266.2,
+            139.2,
+            347.632,
+            204.432
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        },
+        {
+          "id": "Q19",
+          "type": "答案区",
+          "question_number": 19,
+          "bbox": [
+            238.7,
+            276.7,
+            320.132,
+            341.932
+          ],
+          "student_answer": "D",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q20",
+          "type": "答案区",
+          "question_number": 20,
+          "bbox": [
+            183.7,
+            447.2,
+            265.132,
+            512.432
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        }
+      ],
+      "masked_answer_points": 1251,
+      "pipeline_input_stroke_count": 190,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            251.6,
+            342.3,
+            292.8,
+            343.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            204.7,
+            230.4,
+            232.2,
+            232.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            307.0,
+            402.8,
+            368.5,
+            404.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            321.6,
+            225.0,
+            365.5,
+            228.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            158.7,
+            500.0,
+            183.7,
+            500.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            93.3,
+            500.0,
+            158.2,
+            501.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            73.7,
+            275.5,
+            114.4,
+            278.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            114.0,
+            263.6,
+            128.9,
+            295.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            310.6,
+            433.8,
+            364.9,
+            437.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            336.4,
+            124.5,
+            359.2,
+            126.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            183.6,
+            360.0,
+            224.0,
+            364.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            325.5,
+            465.8,
+            482.9,
+            470.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            338.6,
+            127.3,
+            359.4,
+            129.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            164.0,
+            418.9,
+            257.5,
+            422.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            469.8,
+            246.1,
+            491.9,
+            248.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            435.6,
+            398.0,
+            492.3,
+            403.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "横线",
+          "conf": 0.99,
+          "bbox": [
+            263.8,
+            362.2,
+            290.5,
+            364.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "斜线",
+          "conf": 0.989,
+          "bbox": [
+            264.5,
+            401.6,
+            272.8,
+            424.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "斜线",
+          "conf": 0.987,
+          "bbox": [
+            298.2,
+            229.5,
+            304.1,
+            252.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "横线",
+          "conf": 0.985,
+          "bbox": [
+            330.1,
+            297.8,
+            340.1,
+            299.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "横线",
+          "conf": 0.948,
+          "bbox": [
+            171.9,
+            512.4,
+            204.9,
+            518.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "横线",
+          "conf": 0.933,
+          "bbox": [
+            302.4,
+            245.9,
+            327.1,
+            249.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "斜线",
+          "conf": 0.913,
+          "bbox": [
+            293.3,
+            252.5,
+            299.0,
+            268.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            140.1,
+            464.8,
+            169.4,
+            487.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            294.0,
+            109.6,
+            336.8,
+            128.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            384.9,
+            382.0,
+            409.8,
+            404.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            136.1,
+            229.0,
+            149.3,
+            249.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "圈",
+          "conf": 0.992,
+          "bbox": [
+            498.1,
+            210.2,
+            521.8,
+            232.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "圈",
+          "conf": 0.973,
+          "bbox": [
+            62.9,
+            164.2,
+            85.7,
+            196.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "叉",
+          "conf": 0.958,
+          "bbox": [
+            310.9,
+            370.1,
+            319.5,
+            384.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "圈",
+          "conf": 0.927,
+          "bbox": [
+            314.3,
+            64.7,
+            330.2,
+            86.3
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            286.55967999999996,
+            344.15617,
+            303.366425,
+            363.77124000000003
+          ],
+          "image_url": "assets/B-04-H01.png",
+          "ocr_text": "X",
+          "ocr_score": 0.9859,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            300.55809999999997,
+            63.84213,
+            374.56826499999994,
+            86.30873
+          ],
+          "image_url": "assets/B-04-H02.png",
+          "ocr_text": "④① ②⑤",
+          "ocr_score": 0.7703,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            62.9306,
+            140.74703,
+            145.49535500000002,
+            196.65429999999998
+          ],
+          "image_url": "assets/B-04-H03.png",
+          "ocr_text": null,
+          "ocr_score": null,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/B-04-ink.png",
+      "counts": {
+        "symbols_auto": 23,
+        "symbols_review": 8,
+        "handwriting_blocks": 3,
+        "answer_regions": 3
+      }
+    },
+    {
+      "writer": "B",
+      "key": "B-11",
+      "page_num": 11,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 1075,
+      "point_count": 22112,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 4.32,
+      "paper": "assets/B-11-paper.jpg",
+      "answers": [
+        {
+          "id": "Q7",
+          "type": "答案区",
+          "question_number": 7,
+          "bbox": [
+            249.7,
+            56.7,
+            331.132,
+            121.932
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q8",
+          "type": "答案区",
+          "question_number": 8,
+          "bbox": [
+            249.7,
+            161.2,
+            331.132,
+            226.432
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        },
+        {
+          "id": "Q9",
+          "type": "答案区",
+          "question_number": 9,
+          "bbox": [
+            227.7,
+            265.7,
+            309.132,
+            330.932
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        },
+        {
+          "id": "Q10",
+          "type": "答案区",
+          "question_number": 10,
+          "bbox": [
+            249.7,
+            370.2,
+            331.132,
+            435.432
+          ],
+          "student_answer": "C",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q11",
+          "type": "答案区",
+          "question_number": 11,
+          "bbox": [
+            227.7,
+            491.2,
+            309.132,
+            556.432
+          ],
+          "student_answer": "D",
+          "question_answer": "A"
+        },
+        {
+          "id": "Q12",
+          "type": "答案区",
+          "question_number": 12,
+          "bbox": [
+            227.7,
+            612.2,
+            309.132,
+            677.432
+          ],
+          "student_answer": null,
+          "question_answer": "D"
+        },
+        {
+          "id": "Q13",
+          "type": "答案区",
+          "question_number": 13,
+          "bbox": [
+            227.7,
+            733.2,
+            309.132,
+            798.432
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        }
+      ],
+      "masked_answer_points": 1287,
+      "pipeline_input_stroke_count": 1036,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            87.3,
+            213.6,
+            130.2,
+            214.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            86.2,
+            319.1,
+            136.2,
+            321.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            81.9,
+            318.8,
+            107.6,
+            320.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            337.8,
+            230.1,
+            368.1,
+            233.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            486.8,
+            702.8,
+            525.1,
+            705.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            89.5,
+            790.1,
+            107.7,
+            803.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            431.7,
+            459.2,
+            472.6,
+            462.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            362.5,
+            125.5,
+            375.5,
+            126.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            227.1,
+            476.5,
+            257.8,
+            477.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "斜线",
+          "conf": 0.998,
+          "bbox": [
+            156.3,
+            546.9,
+            177.4,
+            561.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            49.8,
+            311.0,
+            59.2,
+            311.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            379.4,
+            160.9,
+            479.8,
+            165.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            395.0,
+            316.8,
+            414.9,
+            319.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            315.3,
+            738.1,
+            333.9,
+            738.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            317.2,
+            733.9,
+            331.5,
+            734.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            416.6,
+            317.6,
+            430.2,
+            318.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            387.4,
+            359.9,
+            397.9,
+            361.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "横线",
+          "conf": 0.994,
+          "bbox": [
+            309.1,
+            617.1,
+            316.9,
+            618.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "斜线",
+          "conf": 0.993,
+          "bbox": [
+            430.8,
+            543.4,
+            435.2,
+            552.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "横线",
+          "conf": 0.992,
+          "bbox": [
+            377.4,
+            178.9,
+            412.2,
+            184.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "斜线",
+          "conf": 0.991,
+          "bbox": [
+            400.4,
+            642.8,
+            405.6,
+            647.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "斜线",
+          "conf": 0.99,
+          "bbox": [
+            50.6,
+            304.0,
+            53.3,
+            311.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "横线",
+          "conf": 0.989,
+          "bbox": [
+            82.1,
+            124.3,
+            136.2,
+            128.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "斜线",
+          "conf": 0.988,
+          "bbox": [
+            90.0,
+            665.1,
+            107.2,
+            678.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "斜线",
+          "conf": 0.985,
+          "bbox": [
+            340.6,
+            428.0,
+            352.1,
+            439.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "横线",
+          "conf": 0.985,
+          "bbox": [
+            83.5,
+            334.7,
+            137.2,
+            339.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "横线",
+          "conf": 0.985,
+          "bbox": [
+            336.9,
+            333.6,
+            354.1,
+            335.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "斜线",
+          "conf": 0.985,
+          "bbox": [
+            262.8,
+            340.1,
+            264.0,
+            354.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "斜线",
+          "conf": 0.984,
+          "bbox": [
+            413.4,
+            332.3,
+            415.3,
+            338.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "横线",
+          "conf": 0.982,
+          "bbox": [
+            162.0,
+            732.7,
+            178.6,
+            735.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "横线",
+          "conf": 0.979,
+          "bbox": [
+            401.8,
+            355.6,
+            438.4,
+            361.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S32",
+          "symbol_type": "斜线",
+          "conf": 0.979,
+          "bbox": [
+            250.5,
+            344.3,
+            252.4,
+            348.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S33",
+          "symbol_type": "点",
+          "conf": 0.976,
+          "bbox": [
+            428.4,
+            578.7,
+            429.7,
+            579.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S34",
+          "symbol_type": "横线",
+          "conf": 0.966,
+          "bbox": [
+            339.8,
+            337.3,
+            351.3,
+            339.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S35",
+          "symbol_type": "斜线",
+          "conf": 0.964,
+          "bbox": [
+            212.6,
+            324.5,
+            215.2,
+            328.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S36",
+          "symbol_type": "斜线",
+          "conf": 0.962,
+          "bbox": [
+            394.2,
+            650.0,
+            400.2,
+            653.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S37",
+          "symbol_type": "波浪线",
+          "conf": 0.957,
+          "bbox": [
+            512.4,
+            457.5,
+            563.2,
+            462.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S38",
+          "symbol_type": "斜线",
+          "conf": 0.947,
+          "bbox": [
+            407.6,
+            638.7,
+            408.8,
+            641.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S39",
+          "symbol_type": "斜线",
+          "conf": 0.93,
+          "bbox": [
+            158.7,
+            651.4,
+            171.6,
+            659.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S40",
+          "symbol_type": "斜线",
+          "conf": 0.925,
+          "bbox": [
+            527.8,
+            129.6,
+            534.3,
+            143.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S41",
+          "symbol_type": "横线",
+          "conf": 0.925,
+          "bbox": [
+            389.3,
+            477.1,
+            435.4,
+            482.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S42",
+          "symbol_type": "斜线",
+          "conf": 0.924,
+          "bbox": [
+            59.2,
+            298.0,
+            62.8,
+            305.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S43",
+          "symbol_type": "斜线",
+          "conf": 0.921,
+          "bbox": [
+            365.9,
+            336.2,
+            369.6,
+            342.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S44",
+          "symbol_type": "斜线",
+          "conf": 0.91,
+          "bbox": [
+            363.8,
+            331.0,
+            364.8,
+            346.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S45",
+          "symbol_type": "斜线",
+          "conf": 0.904,
+          "bbox": [
+            251.7,
+            340.8,
+            252.6,
+            343.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S46",
+          "symbol_type": "斜线",
+          "conf": 0.9,
+          "bbox": [
+            389.1,
+            330.2,
+            393.0,
+            339.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S47",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            111.7,
+            493.6,
+            142.7,
+            512.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S48",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            347.3,
+            143.1,
+            371.2,
+            164.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S49",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            65.7,
+            703.5,
+            104.6,
+            722.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S50",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            397.8,
+            526.2,
+            426.8,
+            546.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S51",
+          "symbol_type": "箭头",
+          "conf": 1.0,
+          "bbox": [
+            83.2,
+            301.7,
+            134.3,
+            335.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S52",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            153.2,
+            686.0,
+            179.8,
+            705.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S53",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            333.6,
+            718.8,
+            360.1,
+            738.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S54",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            336.0,
+            461.2,
+            361.0,
+            480.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S55",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            134.4,
+            719.1,
+            162.1,
+            736.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S56",
+          "symbol_type": "圈",
+          "conf": 0.995,
+          "bbox": [
+            375.4,
+            595.3,
+            399.7,
+            618.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S57",
+          "symbol_type": "勾",
+          "conf": 0.992,
+          "bbox": [
+            358.2,
+            179.8,
+            376.5,
+            184.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S58",
+          "symbol_type": "勾",
+          "conf": 0.987,
+          "bbox": [
+            407.6,
+            179.2,
+            436.4,
+            191.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S59",
+          "symbol_type": "圈",
+          "conf": 0.986,
+          "bbox": [
+            82.3,
+            433.8,
+            96.9,
+            456.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S60",
+          "symbol_type": "勾",
+          "conf": 0.983,
+          "bbox": [
+            498.0,
+            547.5,
+            502.6,
+            551.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S61",
+          "symbol_type": "圈",
+          "conf": 0.983,
+          "bbox": [
+            387.6,
+            638.1,
+            395.9,
+            654.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S62",
+          "symbol_type": "勾",
+          "conf": 0.978,
+          "bbox": [
+            467.8,
+            554.7,
+            474.2,
+            557.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S63",
+          "symbol_type": "勾",
+          "conf": 0.974,
+          "bbox": [
+            156.0,
+            339.5,
+            161.8,
+            342.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S64",
+          "symbol_type": "箭头",
+          "conf": 0.974,
+          "bbox": [
+            403.6,
+            144.7,
+            423.7,
+            154.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S65",
+          "symbol_type": "圈",
+          "conf": 0.969,
+          "bbox": [
+            76.7,
+            678.6,
+            88.3,
+            697.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S66",
+          "symbol_type": "勾",
+          "conf": 0.968,
+          "bbox": [
+            406.4,
+            301.5,
+            410.1,
+            304.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S67",
+          "symbol_type": "勾",
+          "conf": 0.96,
+          "bbox": [
+            268.0,
+            330.9,
+            274.0,
+            336.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S68",
+          "symbol_type": "勾",
+          "conf": 0.949,
+          "bbox": [
+            444.6,
+            553.1,
+            447.9,
+            558.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S69",
+          "symbol_type": "勾",
+          "conf": 0.939,
+          "bbox": [
+            434.8,
+            547.6,
+            439.0,
+            551.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S70",
+          "symbol_type": "勾",
+          "conf": 0.938,
+          "bbox": [
+            161.7,
+            300.5,
+            167.3,
+            307.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S71",
+          "symbol_type": "勾",
+          "conf": 0.932,
+          "bbox": [
+            369.0,
+            341.3,
+            383.4,
+            344.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S72",
+          "symbol_type": "勾",
+          "conf": 0.931,
+          "bbox": [
+            118.1,
+            511.1,
+            127.3,
+            513.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S73",
+          "symbol_type": "勾",
+          "conf": 0.931,
+          "bbox": [
+            391.5,
+            336.3,
+            400.1,
+            345.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S74",
+          "symbol_type": "勾",
+          "conf": 0.923,
+          "bbox": [
+            145.1,
+            336.6,
+            151.8,
+            344.2
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S75",
+          "symbol_type": "叉",
+          "conf": 0.921,
+          "bbox": [
+            440.4,
+            123.1,
+            448.8,
+            133.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S76",
+          "symbol_type": "叉",
+          "conf": 0.919,
+          "bbox": [
+            250.5,
+            124.6,
+            265.5,
+            131.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S77",
+          "symbol_type": "勾",
+          "conf": 0.915,
+          "bbox": [
+            155.3,
+            234.4,
+            160.6,
+            239.8
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            79.910165,
+            87.734495,
+            352.27448499999997,
+            137.67947500000002
+          ],
+          "image_url": "assets/B-11-H01.png",
+          "ocr_text": "没有主见模仿他处\n按照前人的规矩办事。循旧制级及。",
+          "ocr_score": 0.8872,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            331.132,
+            180.75486,
+            381.567475,
+            203.86953499999998
+          ],
+          "image_url": "assets/B-11-H02.png",
+          "ocr_text": "不知实情.",
+          "ocr_score": 0.9778,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            376.77172,
+            118.150815,
+            566.52808,
+            187.84048
+          ],
+          "image_url": "assets/B-11-H03.png",
+          "ocr_text": "N\n、语义相近（正向并列）",
+          "ocr_score": 0.7719,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            349.12051999999994,
+            291.83491499999997,
+            509.49748,
+            355.90792999999996
+          ],
+          "image_url": "assets/B-11-H04.png",
+          "ocr_text": "彼此呼应，西己和\n内部的祸害.\n吕备—(贝2)",
+          "ocr_score": 0.8185,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            338.621705,
+            522.203975,
+            545.44404,
+            584.7216099999999
+          ],
+          "image_url": "assets/B-11-H05.png",
+          "ocr_text": "思想观念，封建迷信。\n难题，阵地，防线",
+          "ocr_score": 0.8599,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H06",
+          "type": "handwriting_block",
+          "bbox": [
+            343.41746,
+            79.35272499999999,
+            440.36948,
+            99.09741000000001
+          ],
+          "image_url": "assets/B-11-H06.png",
+          "ocr_text": "模仿模仿的不好.",
+          "ocr_score": 0.8734,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H07",
+          "type": "handwriting_block",
+          "bbox": [
+            373.40173,
+            220.41705000000002,
+            450.82509,
+            240.76660500000003
+          ],
+          "image_url": "assets/B-11-H07.png",
+          "ocr_text": "积极，容易做到",
+          "ocr_score": 0.9938,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H08",
+          "type": "handwriting_block",
+          "bbox": [
+            84.10105,
+            191.21047,
+            215.18502,
+            242.667625
+          ],
+          "image_url": "assets/B-11-H08.png",
+          "ocr_text": "怀有成见\n积极，不知不觉受到影响",
+          "ocr_score": 0.9104,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H09",
+          "type": "handwriting_block",
+          "bbox": [
+            49.493845,
+            292.35337499999997,
+            287.85582999999997,
+            355.99433999999997
+          ],
+          "image_url": "assets/B-11-H09.png",
+          "ocr_text": "7向\n两酒合缺一不可\n异列\n两个结合交果更好牵连受灾的\n热情",
+          "ocr_score": 0.7271,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H10",
+          "type": "handwriting_block",
+          "bbox": [
+            374.78429,
+            640.36965,
+            413.06392,
+            661.410485
+          ],
+          "image_url": "assets/B-11-H10.png",
+          "ocr_text": "小。",
+          "ocr_score": 0.6254,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H11",
+          "type": "handwriting_block",
+          "bbox": [
+            381.135425,
+            805.32634,
+            446.20215499999995,
+            826.280765
+          ],
+          "image_url": "assets/B-11-H11.png",
+          "ocr_text": "环节配合紧密",
+          "ocr_score": 0.9553,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/B-11-ink.png",
+      "counts": {
+        "symbols_auto": 46,
+        "symbols_review": 31,
+        "handwriting_blocks": 11,
+        "answer_regions": 7
+      }
+    },
+    {
+      "writer": "B",
+      "key": "B-20",
+      "page_num": 20,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 754,
+      "point_count": 14980,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 4.32,
+      "paper": "assets/B-20-paper.jpg",
+      "answers": [
+        {
+          "id": "Q32",
+          "type": "答案区",
+          "question_number": 32,
+          "bbox": [
+            238.7,
+            139.2,
+            320.132,
+            204.432
+          ],
+          "student_answer": "D",
+          "question_answer": "D"
+        },
+        {
+          "id": "Q33",
+          "type": "答案区",
+          "question_number": 33,
+          "bbox": [
+            238.7,
+            276.7,
+            320.132,
+            341.932
+          ],
+          "student_answer": null,
+          "question_answer": "B"
+        },
+        {
+          "id": "Q34",
+          "type": "答案区",
+          "question_number": 34,
+          "bbox": [
+            172.7,
+            463.7,
+            254.132,
+            528.932
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        },
+        {
+          "id": "Q35",
+          "type": "答案区",
+          "question_number": 35,
+          "bbox": [
+            161.7,
+            584.7,
+            243.132,
+            649.932
+          ],
+          "student_answer": null,
+          "question_answer": "C"
+        }
+      ],
+      "masked_answer_points": 2065,
+      "pipeline_input_stroke_count": 653,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            435.5,
+            539.1,
+            443.9,
+            556.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            397.6,
+            192.3,
+            444.8,
+            194.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            522.6,
+            557.5,
+            532.7,
+            573.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            509.5,
+            401.4,
+            518.6,
+            418.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            365.4,
+            423.5,
+            372.4,
+            436.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            201.6,
+            175.1,
+            218.7,
+            177.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            252.1,
+            90.7,
+            272.5,
+            92.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            201.6,
+            172.2,
+            219.2,
+            174.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            215.5,
+            91.1,
+            227.7,
+            116.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            113.9,
+            265.7,
+            231.9,
+            266.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            111.8,
+            360.1,
+            182.0,
+            361.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            228.1,
+            109.0,
+            235.0,
+            127.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            190.1,
+            345.5,
+            242.3,
+            347.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            254.1,
+            483.9,
+            328.6,
+            486.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            226.4,
+            91.6,
+            251.0,
+            94.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            230.5,
+            377.5,
+            302.4,
+            380.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            145.3,
+            379.1,
+            178.5,
+            380.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            266.1,
+            601.6,
+            348.3,
+            605.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            281.4,
+            435.7,
+            354.2,
+            439.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            280.2,
+            571.1,
+            429.0,
+            573.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "斜线",
+          "conf": 0.997,
+          "bbox": [
+            263.9,
+            422.1,
+            268.8,
+            427.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "横线",
+          "conf": 0.993,
+          "bbox": [
+            131.3,
+            377.9,
+            144.7,
+            380.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "点",
+          "conf": 0.991,
+          "bbox": [
+            395.3,
+            247.8,
+            396.0,
+            248.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "横线",
+          "conf": 0.989,
+          "bbox": [
+            329.9,
+            480.5,
+            366.7,
+            484.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "横线",
+          "conf": 0.987,
+          "bbox": [
+            463.4,
+            465.0,
+            523.7,
+            468.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "斜线",
+          "conf": 0.986,
+          "bbox": [
+            311.9,
+            347.9,
+            312.6,
+            358.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "横线",
+          "conf": 0.983,
+          "bbox": [
+            320.1,
+            314.2,
+            338.4,
+            314.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "横线",
+          "conf": 0.981,
+          "bbox": [
+            250.2,
+            346.2,
+            254.8,
+            346.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "横线",
+          "conf": 0.979,
+          "bbox": [
+            431.4,
+            571.4,
+            488.7,
+            572.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "横线",
+          "conf": 0.978,
+          "bbox": [
+            118.1,
+            245.0,
+            206.4,
+            249.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "斜线",
+          "conf": 0.966,
+          "bbox": [
+            547.1,
+            469.1,
+            549.5,
+            471.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S32",
+          "symbol_type": "横线",
+          "conf": 0.96,
+          "bbox": [
+            428.3,
+            601.1,
+            450.4,
+            603.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S33",
+          "symbol_type": "横线",
+          "conf": 0.929,
+          "bbox": [
+            380.6,
+            430.0,
+            392.5,
+            432.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S34",
+          "symbol_type": "波浪线",
+          "conf": 0.921,
+          "bbox": [
+            108.8,
+            500.2,
+            150.2,
+            502.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S35",
+          "symbol_type": "横线",
+          "conf": 0.908,
+          "bbox": [
+            201.0,
+            315.6,
+            218.5,
+            318.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S36",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            109.9,
+            340.2,
+            131.5,
+            363.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S37",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            481.7,
+            432.0,
+            516.1,
+            454.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S38",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            269.7,
+            417.3,
+            284.2,
+            437.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S39",
+          "symbol_type": "圈",
+          "conf": 0.99,
+          "bbox": [
+            195.3,
+            348.4,
+            212.6,
+            364.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S40",
+          "symbol_type": "叉",
+          "conf": 0.93,
+          "bbox": [
+            385.7,
+            408.5,
+            394.8,
+            423.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S41",
+          "symbol_type": "勾",
+          "conf": 0.911,
+          "bbox": [
+            169.8,
+            346.3,
+            187.3,
+            349.6
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            372.79686,
+            410.95109999999994,
+            406.84239999999994,
+            436.226025
+          ],
+          "image_url": "assets/B-20-H01.png",
+          "ocr_text": "15",
+          "ocr_score": 0.4723,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            296.972085,
+            305.5309,
+            414.92173499999996,
+            364.80816
+          ],
+          "image_url": "assets/B-20-H02.png",
+          "ocr_text": "无中生有\n强了关系，绝对化表述",
+          "ocr_score": 0.914,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            74.379925,
+            202.40056499999997,
+            91.489105,
+            223.95986
+          ],
+          "image_url": "assets/B-20-H03.png",
+          "ocr_text": "37%",
+          "ocr_score": 0.9657,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            31.088515,
+            648.3193699999999,
+            499.085075,
+            715.243915
+          ],
+          "image_url": "assets/B-20-H04.png",
+          "ocr_text": "选不列能须的尾气有说不选啥\n下文推断题:重点看文数尾局，批出生体和话，造次适\n排隙已经说过的\n细节查找：对比择优，排除：绝对比表述，偷授主体，以偏概生，",
+          "ocr_score": 0.7693,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            527.168325,
+            449.48996,
+            555.597215,
+            487.51035999999993
+          ],
+          "image_url": "assets/B-20-H05.png",
+          "ocr_text": "H",
+          "ocr_score": 0.2284,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/B-20-ink.png",
+      "counts": {
+        "symbols_auto": 35,
+        "symbols_review": 6,
+        "handwriting_blocks": 5,
+        "answer_regions": 4
+      }
+    },
+    {
+      "writer": "B",
+      "key": "B-36",
+      "page_num": 36,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 228,
+      "point_count": 6515,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 4.32,
+      "paper": "assets/B-36-paper.jpg",
+      "answers": [
+        {
+          "id": "Q19",
+          "type": "答案区",
+          "question_number": 19,
+          "bbox": [
+            205.7,
+            177.7,
+            287.132,
+            242.932
+          ],
+          "student_answer": null,
+          "question_answer": "C"
+        },
+        {
+          "id": "Q20",
+          "type": "答案区",
+          "question_number": 20,
+          "bbox": [
+            238.7,
+            315.2,
+            320.132,
+            380.432
+          ],
+          "student_answer": "D",
+          "question_answer": "C"
+        },
+        {
+          "id": "Q21",
+          "type": "答案区",
+          "question_number": 21,
+          "bbox": [
+            238.7,
+            502.2,
+            320.132,
+            567.432
+          ],
+          "student_answer": null,
+          "question_answer": "D"
+        },
+        {
+          "id": "Q22",
+          "type": "答案区",
+          "question_number": 22,
+          "bbox": [
+            282.7,
+            689.2,
+            364.132,
+            754.432
+          ],
+          "student_answer": "D",
+          "question_answer": "B"
+        }
+      ],
+      "masked_answer_points": 1026,
+      "pipeline_input_stroke_count": 198,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            441.9,
+            439.2,
+            479.2,
+            441.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            505.1,
+            642.8,
+            516.5,
+            665.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            190.3,
+            439.3,
+            241.9,
+            442.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            115.4,
+            624.1,
+            130.8,
+            645.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            137.5,
+            474.1,
+            147.5,
+            495.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            355.5,
+            317.5,
+            421.5,
+            320.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            137.8,
+            317.3,
+            158.0,
+            319.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            160.7,
+            319.7,
+            176.9,
+            320.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            417.8,
+            801.9,
+            434.9,
+            842.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            406.8,
+            420.1,
+            417.5,
+            443.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            251.9,
+            764.4,
+            259.7,
+            779.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            453.6,
+            625.9,
+            505.1,
+            627.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            328.0,
+            472.2,
+            379.4,
+            474.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            201.2,
+            270.5,
+            231.6,
+            272.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            240.8,
+            249.0,
+            253.5,
+            274.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            402.4,
+            659.5,
+            459.9,
+            660.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            303.4,
+            675.6,
+            376.0,
+            677.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            59.9,
+            164.7,
+            214.5,
+            168.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            164.4,
+            758.3,
+            206.4,
+            759.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            165.8,
+            284.9,
+            195.7,
+            286.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            404.5,
+            739.4,
+            419.2,
+            740.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            76.5,
+            488.7,
+            104.1,
+            490.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            410.2,
+            301.1,
+            433.2,
+            304.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            169.1,
+            571.0,
+            226.5,
+            572.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            258.9,
+            569.2,
+            300.1,
+            570.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            252.6,
+            285.7,
+            259.0,
+            305.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            402.2,
+            760.5,
+            431.4,
+            762.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            506.3,
+            255.9,
+            514.1,
+            274.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "斜线",
+          "conf": 0.998,
+          "bbox": [
+            472.8,
+            442.9,
+            479.5,
+            458.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            394.3,
+            691.5,
+            531.6,
+            694.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            185.9,
+            604.3,
+            243.9,
+            607.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S32",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            363.9,
+            758.7,
+            386.8,
+            761.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S33",
+          "symbol_type": "横线",
+          "conf": 0.996,
+          "bbox": [
+            320.1,
+            502.9,
+            404.6,
+            507.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S34",
+          "symbol_type": "横线",
+          "conf": 0.995,
+          "bbox": [
+            185.0,
+            347.1,
+            218.9,
+            352.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S35",
+          "symbol_type": "横线",
+          "conf": 0.995,
+          "bbox": [
+            271.9,
+            586.4,
+            304.3,
+            590.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S36",
+          "symbol_type": "横线",
+          "conf": 0.994,
+          "bbox": [
+            374.6,
+            739.0,
+            403.8,
+            740.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S37",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            227.4,
+            567.4,
+            267.5,
+            572.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S38",
+          "symbol_type": "横线",
+          "conf": 0.988,
+          "bbox": [
+            245.1,
+            602.3,
+            260.4,
+            605.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S39",
+          "symbol_type": "横线",
+          "conf": 0.986,
+          "bbox": [
+            450.9,
+            812.2,
+            461.3,
+            813.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S40",
+          "symbol_type": "横线",
+          "conf": 0.983,
+          "bbox": [
+            428.6,
+            626.7,
+            452.4,
+            627.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S41",
+          "symbol_type": "横线",
+          "conf": 0.983,
+          "bbox": [
+            405.6,
+            502.5,
+            410.6,
+            503.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S42",
+          "symbol_type": "横线",
+          "conf": 0.971,
+          "bbox": [
+            160.2,
+            640.7,
+            203.8,
+            644.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S43",
+          "symbol_type": "斜线",
+          "conf": 0.967,
+          "bbox": [
+            395.1,
+            288.9,
+            401.2,
+            303.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S44",
+          "symbol_type": "横线",
+          "conf": 0.966,
+          "bbox": [
+            241.8,
+            724.1,
+            280.6,
+            728.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S45",
+          "symbol_type": "斜线",
+          "conf": 0.955,
+          "bbox": [
+            436.2,
+            797.6,
+            438.2,
+            799.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S46",
+          "symbol_type": "点",
+          "conf": 0.954,
+          "bbox": [
+            444.5,
+            813.2,
+            449.6,
+            813.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S47",
+          "symbol_type": "点",
+          "conf": 0.95,
+          "bbox": [
+            283.9,
+            765.5,
+            285.5,
+            766.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S48",
+          "symbol_type": "横线",
+          "conf": 0.94,
+          "bbox": [
+            72.2,
+            466.4,
+            234.1,
+            477.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S49",
+          "symbol_type": "点",
+          "conf": 0.93,
+          "bbox": [
+            453.0,
+            303.4,
+            453.2,
+            303.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S50",
+          "symbol_type": "横线",
+          "conf": 0.909,
+          "bbox": [
+            447.6,
+            726.5,
+            449.2,
+            726.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S51",
+          "symbol_type": "斜线",
+          "conf": 0.9,
+          "bbox": [
+            435.4,
+            714.1,
+            441.9,
+            724.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S52",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            453.2,
+            267.6,
+            530.6,
+            289.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S53",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            253.9,
+            455.0,
+            292.0,
+            474.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S54",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            119.7,
+            626.2,
+            144.0,
+            644.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S55",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            417.0,
+            472.0,
+            459.3,
+            490.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S56",
+          "symbol_type": "勾",
+          "conf": 1.0,
+          "bbox": [
+            65.9,
+            397.4,
+            92.7,
+            418.7
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S57",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            378.5,
+            270.2,
+            406.1,
+            286.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S58",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            194.3,
+            519.7,
+            216.2,
+            541.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S59",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            165.1,
+            779.9,
+            191.5,
+            798.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S60",
+          "symbol_type": "圈",
+          "conf": 0.998,
+          "bbox": [
+            288.9,
+            780.8,
+            318.7,
+            799.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S61",
+          "symbol_type": "叉",
+          "conf": 0.983,
+          "bbox": [
+            460.5,
+            235.7,
+            468.5,
+            246.2
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            60.597530000000006,
+            357.89536,
+            95.377555,
+            418.98722999999995
+          ],
+          "image_url": "assets/B-36-H01.png",
+          "ocr_text": "111",
+          "ocr_score": 0.8999,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            451.60277999999994,
+            188.14291500000002,
+            546.99942,
+            253.94412999999997
+          ],
+          "image_url": "assets/B-36-H02.png",
+          "ocr_text": "AB没兰花\n文其他科学家",
+          "ocr_score": 0.9898,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            439.72140499999995,
+            691.6539849999999,
+            492.30188999999996,
+            732.3963
+          ],
+          "image_url": "assets/B-36-H03.png",
+          "ocr_text": "D.\n作者身份",
+          "ocr_score": 0.8462,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/B-36-ink.png",
+      "counts": {
+        "symbols_auto": 51,
+        "symbols_review": 10,
+        "handwriting_blocks": 3,
+        "answer_regions": 4
+      }
+    },
+    {
+      "writer": "B",
+      "key": "B-45",
+      "page_num": 45,
+      "page_size": [
+        595.0,
+        842.0
+      ],
+      "stroke_count": 376,
+      "point_count": 9256,
+      "pipeline_id": "v2-noground",
+      "pipeline_version": "2026-12-04",
+      "coordinate_system": "pdf_pt",
+      "canvas_scale": 4.32,
+      "paper": "assets/B-45-paper.jpg",
+      "answers": [
+        {
+          "id": "Q35",
+          "type": "答案区",
+          "question_number": 35,
+          "bbox": [
+            326.7,
+            106.2,
+            408.132,
+            171.432
+          ],
+          "student_answer": "B",
+          "question_answer": "B"
+        },
+        {
+          "id": "Q36",
+          "type": "答案区",
+          "question_number": 36,
+          "bbox": [
+            260.7,
+            243.7,
+            342.132,
+            308.932
+          ],
+          "student_answer": null,
+          "question_answer": "C"
+        },
+        {
+          "id": "Q37",
+          "type": "答案区",
+          "question_number": 37,
+          "bbox": [
+            161.7,
+            381.2,
+            243.132,
+            446.432
+          ],
+          "student_answer": null,
+          "question_answer": "D"
+        },
+        {
+          "id": "Q38",
+          "type": "答案区",
+          "question_number": 38,
+          "bbox": [
+            227.7,
+            518.7,
+            309.132,
+            583.932
+          ],
+          "student_answer": null,
+          "question_answer": "A"
+        },
+        {
+          "id": "Q39",
+          "type": "答案区",
+          "question_number": 39,
+          "bbox": [
+            205.7,
+            705.7,
+            287.132,
+            770.932
+          ],
+          "student_answer": null,
+          "question_answer": "D"
+        }
+      ],
+      "masked_answer_points": 1280,
+      "pipeline_input_stroke_count": 312,
+      "symbols": [
+        {
+          "id": "S01",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            341.5,
+            333.5,
+            400.5,
+            335.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S02",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            152.6,
+            279.9,
+            206.4,
+            282.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S03",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            400.7,
+            659.6,
+            412.0,
+            683.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S04",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            243.1,
+            383.5,
+            285.6,
+            385.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S05",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            517.5,
+            197.1,
+            543.5,
+            197.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S06",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            276.6,
+            473.9,
+            287.0,
+            495.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S07",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            474.3,
+            469.9,
+            532.7,
+            472.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S08",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            140.0,
+            94.3,
+            168.7,
+            95.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S09",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            207.3,
+            212.9,
+            269.1,
+            215.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S10",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            413.0,
+            176.1,
+            499.1,
+            178.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S11",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            131.3,
+            352.8,
+            179.2,
+            354.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S12",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            270.2,
+            211.9,
+            366.1,
+            214.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S13",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            243.1,
+            402.1,
+            339.0,
+            405.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S14",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            441.4,
+            312.2,
+            480.9,
+            314.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S15",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            115.2,
+            72.5,
+            124.5,
+            98.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S16",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            286.8,
+            380.8,
+            410.6,
+            383.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S17",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            368.5,
+            450.5,
+            387.0,
+            482.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S18",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            92.9,
+            262.8,
+            158.0,
+            266.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S19",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            204.4,
+            314.8,
+            240.6,
+            317.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S20",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            340.3,
+            400.9,
+            454.8,
+            402.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S21",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            384.6,
+            485.6,
+            433.8,
+            489.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S22",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            546.6,
+            179.7,
+            557.1,
+            198.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S23",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            473.6,
+            334.7,
+            555.4,
+            337.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S24",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            258.3,
+            592.5,
+            312.0,
+            595.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S25",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            468.2,
+            263.4,
+            478.3,
+            264.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S26",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            408.4,
+            312.3,
+            428.4,
+            313.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S27",
+          "symbol_type": "斜线",
+          "conf": 1.0,
+          "bbox": [
+            510.4,
+            74.3,
+            520.7,
+            97.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S28",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            411.7,
+            380.4,
+            441.7,
+            382.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S29",
+          "symbol_type": "横线",
+          "conf": 1.0,
+          "bbox": [
+            309.1,
+            521.9,
+            341.7,
+            523.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S30",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            224.0,
+            333.7,
+            239.6,
+            334.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S31",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            290.8,
+            485.0,
+            308.5,
+            487.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S32",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            347.6,
+            448.5,
+            386.5,
+            452.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S33",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            417.6,
+            157.9,
+            433.4,
+            160.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S34",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            478.6,
+            127.4,
+            514.3,
+            130.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S35",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            316.6,
+            91.6,
+            339.0,
+            94.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S36",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            416.7,
+            472.4,
+            460.1,
+            474.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S37",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            367.5,
+            211.5,
+            494.8,
+            213.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S38",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            241.2,
+            366.5,
+            249.9,
+            368.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S39",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            241.8,
+            334.1,
+            255.8,
+            334.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S40",
+          "symbol_type": "斜线",
+          "conf": 0.999,
+          "bbox": [
+            262.6,
+            506.3,
+            268.2,
+            518.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S41",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            223.7,
+            368.7,
+            237.6,
+            369.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S42",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            502.7,
+            263.0,
+            516.1,
+            264.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S43",
+          "symbol_type": "横线",
+          "conf": 0.999,
+          "bbox": [
+            243.1,
+            435.6,
+            260.6,
+            437.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S44",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            517.8,
+            688.8,
+            537.1,
+            691.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S45",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            152.1,
+            385.5,
+            161.7,
+            385.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S46",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            242.6,
+            674.5,
+            369.0,
+            677.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S47",
+          "symbol_type": "横线",
+          "conf": 0.998,
+          "bbox": [
+            163.1,
+            367.9,
+            201.5,
+            370.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S48",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            531.7,
+            244.3,
+            579.7,
+            248.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S49",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            542.2,
+            658.7,
+            571.3,
+            659.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S50",
+          "symbol_type": "横线",
+          "conf": 0.997,
+          "bbox": [
+            491.9,
+            264.0,
+            501.5,
+            265.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S51",
+          "symbol_type": "斜线",
+          "conf": 0.997,
+          "bbox": [
+            471.3,
+            231.8,
+            479.6,
+            252.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S52",
+          "symbol_type": "横线",
+          "conf": 0.995,
+          "bbox": [
+            374.8,
+            641.7,
+            443.1,
+            643.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S53",
+          "symbol_type": "斜线",
+          "conf": 0.993,
+          "bbox": [
+            65.6,
+            577.6,
+            85.6,
+            588.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S54",
+          "symbol_type": "横线",
+          "conf": 0.992,
+          "bbox": [
+            74.2,
+            676.8,
+            201.8,
+            679.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S55",
+          "symbol_type": "横线",
+          "conf": 0.992,
+          "bbox": [
+            409.5,
+            537.7,
+            454.8,
+            541.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S56",
+          "symbol_type": "点",
+          "conf": 0.991,
+          "bbox": [
+            154.6,
+            281.0,
+            155.2,
+            282.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S57",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            241.6,
+            316.3,
+            257.0,
+            317.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S58",
+          "symbol_type": "横线",
+          "conf": 0.991,
+          "bbox": [
+            212.8,
+            369.0,
+            222.3,
+            369.4
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S59",
+          "symbol_type": "斜线",
+          "conf": 0.99,
+          "bbox": [
+            136.6,
+            280.6,
+            149.5,
+            295.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S60",
+          "symbol_type": "横线",
+          "conf": 0.99,
+          "bbox": [
+            161.0,
+            572.1,
+            169.6,
+            573.3
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S61",
+          "symbol_type": "横线",
+          "conf": 0.987,
+          "bbox": [
+            370.6,
+            674.2,
+            386.7,
+            676.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S62",
+          "symbol_type": "横线",
+          "conf": 0.983,
+          "bbox": [
+            341.9,
+            348.0,
+            412.5,
+            353.9
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S63",
+          "symbol_type": "点",
+          "conf": 0.979,
+          "bbox": [
+            345.4,
+            728.5,
+            347.3,
+            729.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S64",
+          "symbol_type": "横线",
+          "conf": 0.977,
+          "bbox": [
+            213.7,
+            279.7,
+            251.8,
+            283.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S65",
+          "symbol_type": "横线",
+          "conf": 0.975,
+          "bbox": [
+            515.6,
+            121.6,
+            553.0,
+            127.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S66",
+          "symbol_type": "横线",
+          "conf": 0.973,
+          "bbox": [
+            218.9,
+            333.5,
+            223.1,
+            334.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S67",
+          "symbol_type": "横线",
+          "conf": 0.973,
+          "bbox": [
+            263.4,
+            641.5,
+            284.1,
+            644.0
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S68",
+          "symbol_type": "斜线",
+          "conf": 0.97,
+          "bbox": [
+            63.5,
+            608.3,
+            79.7,
+            621.6
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S69",
+          "symbol_type": "波浪线",
+          "conf": 0.967,
+          "bbox": [
+            415.9,
+            673.2,
+            473.2,
+            678.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S70",
+          "symbol_type": "横线",
+          "conf": 0.966,
+          "bbox": [
+            414.1,
+            688.8,
+            517.2,
+            694.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S71",
+          "symbol_type": "斜线",
+          "conf": 0.965,
+          "bbox": [
+            151.5,
+            565.1,
+            153.8,
+            571.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S72",
+          "symbol_type": "斜线",
+          "conf": 0.959,
+          "bbox": [
+            128.2,
+            570.9,
+            132.6,
+            575.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S73",
+          "symbol_type": "点",
+          "conf": 0.947,
+          "bbox": [
+            231.3,
+            705.3,
+            231.7,
+            705.7
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S74",
+          "symbol_type": "点",
+          "conf": 0.938,
+          "bbox": [
+            320.9,
+            322.3,
+            321.4,
+            322.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S75",
+          "symbol_type": "斜线",
+          "conf": 0.934,
+          "bbox": [
+            103.2,
+            575.3,
+            104.3,
+            576.2
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S76",
+          "symbol_type": "斜线",
+          "conf": 0.923,
+          "bbox": [
+            332.6,
+            417.1,
+            340.6,
+            421.1
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S77",
+          "symbol_type": "点",
+          "conf": 0.912,
+          "bbox": [
+            235.7,
+            677.2,
+            237.5,
+            677.5
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S78",
+          "symbol_type": "斜线",
+          "conf": 0.904,
+          "bbox": [
+            520.7,
+            521.3,
+            522.4,
+            529.8
+          ],
+          "bucket": "symbols_auto"
+        },
+        {
+          "id": "S79",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            164.2,
+            720.6,
+            198.6,
+            746.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S80",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            450.8,
+            316.9,
+            475.7,
+            338.0
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S81",
+          "symbol_type": "圈",
+          "conf": 1.0,
+          "bbox": [
+            383.6,
+            453.5,
+            410.6,
+            475.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S82",
+          "symbol_type": "箭头",
+          "conf": 1.0,
+          "bbox": [
+            183.0,
+            334.4,
+            271.7,
+            357.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S83",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            267.9,
+            351.5,
+            291.1,
+            370.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S84",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            86.3,
+            572.5,
+            127.6,
+            588.9
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S85",
+          "symbol_type": "圈",
+          "conf": 0.999,
+          "bbox": [
+            146.4,
+            693.3,
+            162.3,
+            708.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S86",
+          "symbol_type": "圈",
+          "conf": 0.998,
+          "bbox": [
+            391.1,
+            434.5,
+            403.6,
+            453.4
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S87",
+          "symbol_type": "圈",
+          "conf": 0.997,
+          "bbox": [
+            213.1,
+            123.8,
+            273.1,
+            144.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S88",
+          "symbol_type": "圈",
+          "conf": 0.996,
+          "bbox": [
+            474.0,
+            795.6,
+            545.1,
+            821.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S89",
+          "symbol_type": "勾",
+          "conf": 0.996,
+          "bbox": [
+            355.8,
+            639.8,
+            374.4,
+            644.1
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S90",
+          "symbol_type": "圈",
+          "conf": 0.984,
+          "bbox": [
+            408.1,
+            328.5,
+            417.8,
+            339.5
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S91",
+          "symbol_type": "箭头",
+          "conf": 0.984,
+          "bbox": [
+            496.2,
+            200.0,
+            561.3,
+            213.8
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S92",
+          "symbol_type": "圈",
+          "conf": 0.961,
+          "bbox": [
+            155.2,
+            362.1,
+            165.2,
+            374.6
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S93",
+          "symbol_type": "圈",
+          "conf": 0.94,
+          "bbox": [
+            408.7,
+            30.7,
+            422.7,
+            54.3
+          ],
+          "bucket": "symbols_review"
+        },
+        {
+          "id": "S94",
+          "symbol_type": "弧括号",
+          "conf": 0.548,
+          "bbox": [
+            552.4,
+            197.2,
+            556.5,
+            211.0
+          ],
+          "bucket": "symbols_review"
+        }
+      ],
+      "handwriting": [
+        {
+          "id": "H01",
+          "type": "handwriting_block",
+          "bbox": [
+            255.49528500000002,
+            334.002995,
+            278.43714,
+            358.024975
+          ],
+          "image_url": "assets/B-45-H01.png",
+          "ocr_text": "D",
+          "ocr_score": 0.2585,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H02",
+          "type": "handwriting_block",
+          "bbox": [
+            274.159845,
+            400.365875,
+            486.77164999999997,
+            451.13175
+          ],
+          "image_url": "assets/B-45-H02.png",
+          "ocr_text": "和培音志问题+对策并列，选对策\n片面.",
+          "ocr_score": 0.8894,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H03",
+          "type": "handwriting_block",
+          "bbox": [
+            523.84154,
+            414.4075,
+            560.22015,
+            450.656495
+          ],
+          "image_url": "assets/B-45-H03.png",
+          "ocr_text": "问题\n对策.",
+          "ocr_score": 0.916,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H04",
+          "type": "handwriting_block",
+          "bbox": [
+            79.737345,
+            308.46883999999994,
+            102.72240500000001,
+            330.46018499999997
+          ],
+          "image_url": "assets/B-45-H04.png",
+          "ocr_text": "59%",
+          "ocr_score": 0.8801,
+          "ocr_engine": "MacB PP-OCRv6"
+        },
+        {
+          "id": "H05",
+          "type": "handwriting_block",
+          "bbox": [
+            501.63417000000004,
+            519.611675,
+            560.22015,
+            550.460045
+          ],
+          "image_url": "assets/B-45-H05.png",
+          "ocr_text": "总后全部",
+          "ocr_score": 0.8712,
+          "ocr_engine": "MacB PP-OCRv6"
+        }
+      ],
+      "ink_image": "assets/B-45-ink.png",
+      "counts": {
+        "symbols_auto": 78,
+        "symbols_review": 16,
+        "handwriting_blocks": 5,
+        "answer_regions": 5
+      }
+    }
+  ]
+}

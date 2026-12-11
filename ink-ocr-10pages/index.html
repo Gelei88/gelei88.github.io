@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>十页答题与手写 OCR</title>
+<style>
+:root{color-scheme:light;--bg:#edf1ed;--fg:#19292b;--quiet:#4d6161;--paper:#fff;--edge:#c7d3cc;--primary:#135b4c;--hover:#e0ebe6;--symbol:#21518a;--hand:#257348;--answer:#a45218}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.52 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+header,main{width:min(1510px,100%);margin:auto;padding-inline:clamp(12px,3vw,38px)}header{display:flex;align-items:end;justify-content:space-between;gap:12px;padding-top:21px;padding-bottom:12px}h1,h2,h3,p{margin:0}h1{font-size:28px;letter-spacing:-.025em}h2{font-size:16px}.meta,.muted,small{color:var(--quiet)}
+a{color:var(--primary);text-underline-offset:3px}button,select{font:inherit;border:1px solid var(--edge);border-radius:4px;background:var(--paper);color:var(--fg);padding:5px 9px;min-height:34px;cursor:pointer}
+button:hover,select:hover{background:var(--hover)}button[aria-pressed=true]{background:var(--primary);color:white;border-color:var(--primary)}button:disabled{opacity:.45;cursor:default}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #176592;outline-offset:2px}
+.downloads,.nav,.nav-group,.control,.legend,.tabs{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.nav{gap:12px;padding:9px 0;border-block:1px solid var(--edge)}.nav-group strong{margin-right:2px}.controls{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin:9px 0}.control label{white-space:nowrap}.legend span::before{content:"";display:inline-block;width:9px;height:9px;margin-right:4px;background:var(--swatch)}
+.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:12px}figure,.results{margin:0;border:1px solid var(--edge);background:var(--paper);min-width:0}
+figcaption,.result-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:5px;padding:8px 10px;background:#f8faf8;border-bottom:1px solid var(--edge)}
+.viewport{height:min(76vh,890px);min-height:420px;overflow:auto;background:#e2e8e3;overscroll-behavior:contain}
+canvas{display:block;background:white;width:100%;height:auto;margin-inline:auto;cursor:crosshair}
+.results{align-self:start}.result-head{display:block}.stats{margin-top:5px}.tabs{padding:8px 10px;border-bottom:1px solid var(--edge)}.list{max-height:68vh;overflow:auto;overscroll-behavior:contain;padding:0 10px}.row{padding:9px 0;border-bottom:1px solid var(--edge);display:grid;grid-template-columns:minmax(110px,36%) minmax(0,1fr);gap:10px;align-items:start}.row:last-child{border:0}.row p{overflow-wrap:anywhere}.row p+p{margin-top:4px}
+.row img{display:block;width:auto;max-width:100%;height:auto;max-height:110px;object-fit:contain;object-position:left;margin-top:5px}.hint{padding:10px 0;color:var(--quiet)}code{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,monospace;font-size:13px}
+main{padding-bottom:22px}
+@media(max-width:800px){header{align-items:start;flex-direction:column}.layout{grid-template-columns:minmax(0,1fr)}.viewport{height:61vh;min-height:310px}.list{max-height:none}}
+</style></head>
+<body><header><div><h1>十页答题与手写 OCR</h1><p class="meta">v2-noground · 2026-12-04 · NetV3 → HistGB · MacB PPOCR</p></div><div class="downloads"><a href="./results.json" download>下载十页 JSON</a></div></header>
+<main><div class="nav" id="nav" aria-label="按写者选页"></div>
+<div class="controls"><div class="control">
+<label><input type="checkbox" id="ink" checked> 笔迹</label><label><input type="checkbox" id="symbol" checked> 符号框</label><label><input type="checkbox" id="hand" checked> 手写框</label><label><input type="checkbox" id="answer" checked> 作答区</label>
+<label>缩放 <select id="zoom"><option value="1">适合宽度</option><option value="1.35">135%</option><option value="1.75">175%</option><option value="2.2">220%</option></select></label><button id="clear" type="button">取消高亮</button>
+</div><div class="legend" aria-label="框颜色"><span style="--swatch:var(--symbol)">符号</span><span style="--swatch:var(--hand)">手写</span><span style="--swatch:var(--answer)">作答区</span></div></div>
+<div class="layout"><figure><figcaption><strong id="title">正在读取卷面…</strong><small id="identity"></small></figcaption><div class="viewport" id="viewport"><canvas id="paper" aria-label="所选卷面的题干、笔迹和事件框"></canvas></div></figure>
+<aside class="results"><div class="result-head"><h2>识别结果</h2><p class="stats muted" id="stats"></p></div><div class="tabs" id="tabs"><button data-tab="hand" type="button">手写 OCR</button><button data-tab="answer" type="button">数据库答案</button><button data-tab="symbol" type="button">符号</button></div><div class="list" id="list" aria-live="polite"></div></aside></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function make(tag,text,style){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(style)n.className=style;return n}
+const tags={A:'写者 A · 腾千里',B:'写者 B · BBB'}, colors={symbol:'#21518a',hand:'#257348',answer:'#a45218'};
+const pageCanvas=$('paper'), image=new Image(), inkImage=new Image();
+let page=null, currentKey=null, selected=null, tab='hand';
+let meta=[];
+async function read(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('读取失败 '+r.status);return r.json()}
+async function initialize(){
+ try{meta=await read('./manifest.json');renderNav();await openPage(new URLSearchParams(location.search).get('page') || meta[0].key,true)}
+ catch(e){$('title').textContent=e.message}
+}
+function renderNav(){
+ for(const [tag,name] of Object.entries(tags)){
+  const row=make('div',undefined,'nav-group');row.append(make('strong',name));
+  for(const p of meta.filter(x=>x.writer===tag)){
+   const b=make('button','第 '+p.page_num+' 页');b.type='button';b.dataset.page=p.key;b.onclick=()=>openPage(p.key,true);row.append(b)
+  }
+  $('nav').append(row)
+ }
+}
+function items(kind){if(!page)return [];return {hand:page.handwriting,answer:page.answers,symbol:page.symbols}[kind]}
+async function openPage(key,reset){
+ if(!meta.some(p=>p.key===key))key=meta[0].key;
+ currentKey=key;
+ try{
+  const data=await read('./pages/'+key+'.json');if(currentKey!==key)return;
+  page=data;
+  if(reset){selected=null;$('viewport').scrollTo(0,0);tab=page.answers.length?'answer':'hand'}
+  for(const b of document.querySelectorAll('[data-page]'))b.setAttribute('aria-pressed',String(b.dataset.page===key));
+  $('title').textContent=tags[page.writer]+' · 第 '+page.page_num+' 页';
+  $('identity').textContent=page.stroke_count+' 笔 · 排除 '+page.masked_answer_points.toLocaleString()+' 个作答区采样点';
+  $('stats').textContent=`${page.symbols.length} 符号 · ${page.handwriting.length} 手写块 · ${page.answers.length} 作答区`;
+  pageCanvas.width=page.page_size[0]*2;pageCanvas.height=page.page_size[1]*2;
+  if(image.dataset.key!==key){image.dataset.key=key;image.src=page.paper;inkImage.src=page.ink_image}
+  draw();renderItems();
+ }catch(e){if(key===currentKey)$('title').textContent=e.message}
+}
+function draw(){
+ if(!page || !image.complete || !image.naturalWidth)return;
+ const c=pageCanvas.getContext('2d');c.setTransform(2,0,0,2,0,0);c.drawImage(image,0,0,...page.page_size);
+ if($('ink').checked && inkImage.complete && inkImage.naturalWidth)c.drawImage(inkImage,0,0,...page.page_size);
+ for(const kind of Object.keys(colors)){
+  if(!$(kind).checked && selected?.kind!==kind)continue;
+  for(const obj of items(kind)){
+   const chosen=selected?.id===obj.id&&selected.kind===kind;
+   if(!$(kind).checked&&!chosen)continue;
+   const [x,y,u,v]=obj.bbox;
+   c.strokeStyle=colors[kind];c.globalAlpha=selected&&!chosen ? .34 : .94;c.lineWidth=chosen?2.7:1;
+   c.setLineDash(kind==='symbol'&&obj.bucket==='symbols_review'?[3,2]:[]);
+   c.strokeRect(x,y,Math.max(1,u-x),Math.max(1,v-y));
+  }
+ }
+ c.setLineDash([]);c.globalAlpha=1;
+}
+image.onload=draw;inkImage.onload=draw;
+for(const k of ['ink','symbol','hand','answer'])$(k).onchange=draw;
+$('zoom').onchange=()=>{pageCanvas.style.width=100*Number($('zoom').value)+'%';if(selected)scrollToBox(selected.obj)};
+$('clear').onclick=()=>{selected=null;draw();renderItems()};
+for(const b of document.querySelectorAll('[data-tab]'))b.onclick=()=>{tab=b.dataset.tab;renderItems()};
+function scrollToBox(obj){
+ const viewport=$('viewport'),ratio=pageCanvas.clientWidth/page.page_size[0];
+ viewport.scrollTo(Math.max(0,(obj.bbox[0]+obj.bbox[2])*ratio/2-viewport.clientWidth/2),Math.max(0,(obj.bbox[1]+obj.bbox[3])*ratio/2-viewport.clientHeight/2));
+}
+function choose(kind,obj,scroll=true){selected={kind,id:obj.id,obj};tab=kind;if(scroll)scrollToBox(obj);draw();renderItems()}
+pageCanvas.addEventListener('click',e=>{
+ const br=pageCanvas.getBoundingClientRect(),x=(e.clientX-br.left)*page.page_size[0]/br.width,y=(e.clientY-br.top)*page.page_size[1]/br.height;
+ const hits=Object.keys(colors).filter(k=>$(k).checked).flatMap(k=>items(k).filter(obj=>{const [l,t,r,b]=obj.bbox;return l-2<=x&&x<=r+2&&t-2<=y&&y<=b+2}).map(obj=>({k,obj})));
+ const area=({bbox:b})=>Math.max(1,b[2]-b[0])*Math.max(1,b[3]-b[1]);
+ hits.sort((a,b)=>area(a.obj)-area(b.obj));if(hits.length)choose(hits[0].k,hits[0].obj,false);
+});
+function renderItems(){
+ for(const b of document.querySelectorAll('[data-tab]'))b.setAttribute('aria-pressed',String(b.dataset.tab===tab));
+ const list=$('list');list.replaceChildren();
+ const found=items(tab);
+ if(!found.length){list.append(make('p',tab==='answer'?'本页没有作答区。':'本页无对应分组。','hint'));return}
+ for(const obj of found){
+  const row=make('article',undefined,'row'), left=make('div'),right=make('div');
+  const title=tab==='symbol'?obj.symbol_type:tab==='answer'?'第 '+obj.question_number+' 题':'手写块';
+  const b=make('button',`${obj.id} · ${title}`);
+  b.type='button';b.setAttribute('aria-pressed',String(selected?.kind===tab&&selected.id===obj.id));b.onclick=()=>choose(tab,obj);left.append(b);
+  const url=obj.image_url;
+  if(url){const p=new Image();p.src=url;p.loading='lazy';p.alt='OCR 输入裁图';left.append(p)}
+  if(tab==='answer'){
+   right.append(make('p','学生作答 · '+(obj.student_answer||'数据库未记录')));
+   right.append(make('p','标准答案 · '+(obj.question_answer||'数据库未记录'),'muted'));
+  }else if(tab==='hand'){
+   right.append(make('p',obj.ocr_text || (obj.ocr_engine?'识别结果为空':'等待 MacB PPOCR')));
+   if(typeof obj.ocr_score==='number')right.append(make('small','OCR '+obj.ocr_score.toFixed(3)))
+  }else right.append(make('p',`${obj.bucket==='symbols_review'?'待复核':'自动'} · ${obj.conf.toFixed(3)}`));
+  row.append(left,right);list.append(row);
+ }
+}
+initialize();
+</script></body></html>
