@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V4 · 50 页表现</title>
+<style>
+:root{--bg:#edf1ee;--panel:#fbfdfa;--ink:#17211d;--mut:#5b6963;--line:#c4d1cb;--accent:#1f4b3f;--warn:#b45309;--new:#b91c1c}
+*{box-sizing:border-box} html,body{margin:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);font-size:13px;line-height:1.45}
+header{background:#173a30;color:#f2f7f4;padding:12px 24px 12px;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.hwrap{max-width:1780px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+h1{font-size:20px;margin:0 0 4px;letter-spacing:-.01em;font-weight:650}
+.sub{font-size:11.5px;opacity:.8;line-height:1.5}
+.sub code{background:rgba(255,255,255,.12);padding:1px 4px;border-radius:3px}
+.stats{display:flex;gap:16px;white-space:nowrap;flex-wrap:wrap}
+.stat b{display:block;font-size:19px;line-height:1.15;font-variant-numeric:tabular-nums;font-weight:650}
+.stat span{display:block;font-size:10px;opacity:.68;white-space:nowrap}
+.stat.hl b{color:#fde68a}
+.tabsbar{max-width:1780px;margin:12px auto 0;padding:0 22px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--panel);border-radius:6px 6px 0 0;padding:7px 14px;cursor:pointer;font:inherit;font-size:13px;color:var(--ink)}
+.tab.on{background:#173a30;color:#fff;border-color:#173a30;font-weight:650}
+.tab .n{opacity:.65;margin-left:4px;font-variant-numeric:tabular-nums}
+.tabnote{margin-left:auto;font-size:10.5px;color:var(--mut)}
+main{max-width:1780px;margin:0 auto;display:grid;grid-template-columns:242px minmax(0,1fr) 392px;gap:14px;padding:12px 22px 24px;align-items:start}
+aside,section{min-width:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:9px 11px;margin-bottom:10px}
+.card h3{margin:0 0 6px;font-size:13px;font-weight:650}
+.left{position:sticky;top:86px}
+.filterbox .fh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.fh b{font-size:12px}.fh span{font-size:10px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.tchip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:2px 7px;font-size:10.5px;cursor:pointer;color:var(--ink);white-space:nowrap}
+.tchip:hover{background:#e4eee9}.tchip.on{background:#173a30;color:#f4faf6;border-color:#173a30}
+.tchip .n{opacity:.62;margin-left:3px;font-variant-numeric:tabular-nums}
+.pagelist{max-height:calc(100vh - 260px);overflow:auto;display:flex;flex-direction:column;gap:4px;padding-right:2px}
+.pgbtn{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;background:transparent;padding:5px 7px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.pgbtn:hover{background:#e5efea}.pgbtn.on{background:#24362f;color:#f5faf5;border-color:#24362f}
+.pgbtn .pid{font-weight:700;font-size:13px;min-width:30px;font-variant-numeric:tabular-nums}
+.pgbtn .pp{font-size:10px;opacity:.65;min-width:26px}
+.pgbtn .nums{margin-left:auto;font-size:10.5px;opacity:.82;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pgbtn .plus{color:#f59e0b;font-weight:700}
+.pgbtn.on .plus{color:#fcd34d}
+.viewtop{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin:1px 0 6px}
+.viewtop h2{font-size:17px;margin:0}
+.topline{font-size:11px;color:var(--mut);margin-top:2px}
+.nav{display:flex;gap:4px}
+.btn{border:1px solid var(--line);background:var(--panel);padding:4px 8px;border-radius:4px;cursor:pointer;font-size:11.5px;color:var(--ink)}
+.btn:hover{background:#e3ece7}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:6px 9px;font-size:11.5px;margin-bottom:6px}
+.toolbar label{display:inline-flex;align-items:center;gap:3px;cursor:pointer;white-space:nowrap}
+.toolbar .sep{width:1px;height:15px;background:var(--line)}
+.frame{position:relative;background:#fff;border:1px solid var(--line);overflow:auto;max-height:calc(100vh - 230px);border-radius:3px}
+.inner{position:relative;width:100%;line-height:0}
+.inner > img{width:100%;display:block}
+.inner > img#ink{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#overlay{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+#overlay rect{pointer-events:auto;cursor:pointer}
+.frame.zoomed .inner{width:160%}
+.legendline{font-size:10.5px;color:var(--mut);margin:5px 0 0;display:flex;flex-wrap:wrap;gap:12px}
+.legendline i{display:inline-block;width:16px;height:0;border-top:2px solid;margin-right:3px;vertical-align:middle}
+.legendline .legtypes{margin-left:4px;border-left:1px solid var(--line);padding-left:10px}
+.kv{font-size:11.5px;color:var(--mut);line-height:1.55}
+.kv b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.tag{font-size:10px;padding:1px 6px;border-radius:999px;border:1px solid var(--line);background:#f3f8f5}
+.tag.auto{background:#eef3fa;border-color:#c5d4e8}.tag.review{background:#fbf1dc;border-color:#e5c98f;color:#7a4c06}
+.tag.new{background:#fee2e2;border-color:#fca5a5;color:#991b1b;font-weight:600}
+.tag.ctx{background:#ede9fe;border-color:#c4b5fd;color:#5b21b6;font-weight:600}
+.tag.fixed{background:#dcfce7;border-color:#86efac;color:#166534}
+.detailbox .ttl{font-size:15px;font-weight:650;margin:0 0 3px}
+.detailbox .subttl{font-size:10.5px;color:var(--mut);margin-bottom:5px}
+.symlist,.blklist{max-height:300px;overflow:auto}
+.row{display:flex;align-items:center;gap:5px;font-size:11.5px;padding:3px 2px;border-top:1px dotted #d7e1db;cursor:pointer}
+.row:hover{background:#eaf2ee}
+.row.sel{background:#cfe3d8;font-weight:650}
+.row .sw{width:8px;height:8px;border-radius:2px;flex:none}
+.row .grow{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .num{color:var(--mut);font-variant-numeric:tabular-nums;font-size:10.5px}
+.muted{color:var(--mut)}.empty{color:var(--mut);font-size:11.5px}
+.bottom{max-width:1780px;margin:0 auto;padding:0 22px 30px}
+details.summary{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:7px 12px}
+details.summary summary{cursor:pointer;font-size:12.5px;font-weight:600}
+.scroll{overflow:auto;max-height:70vh}
+table.diff{border-collapse:collapse;width:100%;font-size:11px;margin-top:6px}
+table.diff th,table.diff td{border-bottom:1px solid #d9e4de;padding:3px 6px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.diff th{position:sticky;top:0;background:#f2f8f4;text-align:right}
+table.diff td.l,table.diff th.l{text-align:left}
+table.diff tr:hover td{background:#f0f7f3}
+table.diff tr.clickable{cursor:pointer}
+.foot{font-size:10.5px;color:var(--mut);margin:8px 2px 0;line-height:1.6}
+.foot b{color:var(--ink)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+/* diff views */
+.diffview{max-width:1780px;margin:0 auto;padding:12px 22px 30px}
+.diffbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:8px 12px;margin-bottom:8px}
+.diffbar select,.diffbar input{font:inherit;font-size:12px;padding:3px 6px;border:1px solid var(--line);border-radius:4px;background:#fff}
+.diffbar .sep{width:1px;height:18px;background:var(--line)}
+.diffsum{font-size:12px}
+.diffsum b{font-size:14px}
+.diffnote{font-size:11px;color:var(--mut);margin:0 2px 8px;line-height:1.6}
+.diffgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:10px}
+.dcard{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden;display:flex;flex-direction:column}
+.dcard img{width:100%;height:150px;object-fit:contain;background:#fff;display:block;cursor:pointer}
+.dcbody{padding:5px 8px 7px;font-size:11px;display:flex;flex-direction:column;gap:2px}
+.dctop{display:flex;align-items:center;gap:5px}
+.dctype{font-weight:700;font-size:12.5px}
+.dcmeta{color:var(--mut);font-size:10.5px;line-height:1.4;word-break:break-all}
+.dcbody button{margin-top:3px;align-self:flex-start}
+.tchgbox{margin-top:16px;padding-top:10px;border-top:1px solid var(--line)}
+.tchgbox h3{font-size:13px;margin:0 0 4px}
+@media(max-width:1250px){main{grid-template-columns:200px minmax(0,1fr)}main .right{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px}main .right .card{margin:0}}
+@media(max-width:800px){header{position:static}.hwrap{display:block}.stats{margin-top:8px;flex-wrap:wrap}.left{position:static}.pagelist{max-height:300px}main{display:block;padding:10px}.viewtop{flex-wrap:wrap}.frame{max-height:none}main .right{display:block}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div>
+      <h1>V4 · 50 页表现</h1>
+    </div>
+  </div>
+</header>
+
+<main id="pageMain">
+  <aside class="left">
+    <div class="card filterbox">
+      <div class="fh"><b>类型筛选</b><span id="filterhint"></span></div>
+      <div class="chips" id="typechips"></div>
+      <label style="display:block;margin-top:7px;font-size:11.5px"><input type="checkbox" id="onlyNewChk"> 只看有 V4 新增的页</label>
+    </div>
+    <div class="pagelist" id="pages"></div>
+  </aside>
+  <section>
+    <div class="viewtop">
+      <div><h2 id="vtitle">…</h2><div class="topline" id="topline"></div></div>
+      <div class="nav"><button class="btn" id="prev" title="← 上一页">← 上一页</button><button class="btn" id="zoom">放大</button><button class="btn" id="next" title="下一页 →">下一页 →</button></div>
+    </div>
+    <div class="toolbar" id="toolbar">
+      <label><input type="checkbox" id="tPaper" checked> 底稿</label>
+      <label><input type="checkbox" id="tInk" checked> 笔迹层</label>
+      <span class="sep"></span>
+      <label><input type="checkbox" id="tBase" checked> 旧符号</label>
+      <label><input type="checkbox" id="tNew" checked> <b style="color:#b91c1c">V4 新增</b>（<span id="tNewN">111</span>）</label>
+      <label><input type="checkbox" id="tBlocks" checked> 手写块</label>
+      <span class="sep"></span>
+      <button class="btn" id="newOnlyBtn">只看 V4 新增</button>
+    </div>
+    <div class="frame" id="frame">
+      <div class="inner" id="inner">
+        <img id="paper" alt="page paper" src="">
+        <img id="ink" alt="ink layer" src="">
+        <svg id="overlay" preserveAspectRatio="none" aria-label="recognition overlay"></svg>
+      </div>
+    </div>
+  </section>
+  <aside class="right">
+    <div class="card" id="pageinfo"></div>
+    <div class="card detailbox" id="detail"></div>
+    <div class="card"><h3>V4 新增 <span class="muted" id="newcount"></span></h3><div class="symlist" id="newlist"></div></div>
+    <div class="card"><h3>全部符号（V4）<span class="muted" id="symcount"></span></h3><div class="symlist" id="symlist"></div></div>
+    <div class="card"><h3>手写块 <span class="muted" id="blkcount"></span></h3><div class="blklist" id="blklist"></div></div>
+  </aside>
+</main>
+
+
+
+<section class="bottom">
+  <details class="summary">
+    <summary>50 页汇总表</summary>
+    <div class="scroll"><table class="diff"><thead><tr>
+      <th class="l">页</th><th>PDF页</th><th>旧符号</th><th>V4</th><th>V4新增</th><th>审计漏</th><th>救回</th><th>状态</th><th></th>
+    </tr></thead><tbody id="summaryTable"></tbody></table></div>
+  </details>
+</section>
+
+<script src="viewer-data.js"></script>
+<script>
+const D = window.V4DATA;
+const COL = {'横线':'#1d4ed8','圈':'#15803d','斜线':'#ea580c','勾':'#7c3aed','叉':'#e11d48','箭头':'#0e7490','弧括号':'#c026d3','未定':'#475569'};
+const $ = id => document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+let tab='pages', ix=0, sel=null, typeFilter=null, onlyNew=false, cmp='baseline';
+let diffF={new:{t:'',p:'',q:''}, lost:{t:'',p:'',q:''}};
+{const qc=new URLSearchParams(location.search).get('cmp'); if(qc&&D.diffs[qc]) cmp=qc;}
+const S={paper:true,ink:true,base:true,new:true,blocks:true};
+
+function esc(s){return String(s==null?'':s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')}
+function col(t){return COL[t]||'#64748b'}
+function bboxText(b){return b.map(v=>Number(v).toFixed(1)).join(', ')}
+function idsText(ids){let a=(ids||[]).slice(0,40).map(String);return a.join(',')+((ids||[]).length>40?' …('+ids.length+')':'')}
+function page(){return D.pages[ix]}
+function optLabel(o){return `${o.label}（${o.n}）· V4仅 ${o.onlyV4} / 过去仅 ${o.pastOnly}`}
+
+function buildHeader(){
+  const s=D.summary;
+  $('tabNewN').textContent=D.diffs.baseline.onlyV4.length; $('tabLostN').textContent=D.diffs.baseline.pastOnly.length;
+  $('tNewN').textContent=s.n_new;
+  $('stats').innerHTML =
+    `<div class="stat"><b>${s.n_pages}</b><span>页</span></div>`+
+    `<div class="stat"><b>${s.n_symbols}</b><span>V4 符号</span></div>`+
+    `<div class="stat"><b>${s.n_baseline}</b><span>baseline 保留</span></div>`+
+    `<div class="stat hl"><b>+${s.n_new}</b><span>V4 新增</span></div>`+
+    `<div class="stat"><b>−${s.n_ignored_arrows||0}</b><span>新增箭头·忽略</span></div>`+
+    `<div class="stat hl"><b>${s.n_recovered}/104</b><span>104 漏·救回</span></div>`+
+    `<div class="stat"><b>${s.n_five_recovered}/87</b><span>五类·救回</span></div>`+
+    `<div class="stat"><b>${(s.precision_est*100).toFixed(1)}%</b><span>估精度</span></div>`;
+}
+
+function buildTypeChips(){
+  const tc = D.summary.type_counts;
+  let h=`<button class="tchip ${typeFilter===null?'on':''}" data-t="">全部<span class="n">50</span></button>`;
+  for (const t of Object.keys(tc).sort((a,b)=>tc[b]-tc[a]))
+    h+=`<button class="tchip ${typeFilter===t?'on':''}" data-t="${esc(t)}" style="border-color:${col(t)}55"><span style="color:${col(t)}">${esc(t)}</span><span class="n">${tc[t]}</span></button>`;
+  $('typechips').innerHTML=h;
+  $('typechips').querySelectorAll('.tchip').forEach(b=>b.addEventListener('click',()=>{typeFilter=b.dataset.t||null; if(typeFilter){const fi=D.pages.findIndex(p=>p.symbols.some(s=>s.type===typeFilter)); if(fi>=0&&!page().symbols.some(s=>s.type===typeFilter)){ix=fi;sel=null;}} renderPages();}));
+  const nvis=D.pages.filter(p=>!typeFilter||p.symbols.some(s=>s.type===typeFilter)).length;
+}
+
+function buildPageList(){
+  const vis=D.pages.map((p,i)=>({p,i})).filter(x=>(!typeFilter||x.p.symbols.some(s=>s.type===typeFilter))&&(!onlyNew||x.p.n_new>0));
+  $('pages').innerHTML=vis.map(({p,i})=>{
+    return `<button class="pgbtn ${i===ix?'on':''}" data-i="${i}" title="旧 ${p.n_base} → V4 ${p.n_v4} · 新增 ${p.n_new}">
+      <span class="pid">${p.sid}</span><span class="pp">p${p.page_num}</span>
+      <span class="nums">${p.n_v4} 符${p.n_new?` · <span class="plus">+${p.n_new}</span>`:''}</span></button>`;
+  }).join('');
+  $('pages').querySelectorAll('.pgbtn').forEach(b=>b.addEventListener('click',()=>{ix=+b.dataset.i;sel=null;renderPages();}));
+  const cur=document.querySelector(`.pgbtn[data-i="${ix}"]`); if(cur){const pl=$('pages'); const top=cur.offsetTop; if(top<pl.scrollTop||top+cur.offsetHeight>pl.scrollTop+pl.clientHeight) pl.scrollTop=Math.max(0,top-20);}
+}
+
+function rectEl(b,color,o){
+  const g=document.createElementNS(NS,'g');
+  const mk=(stroke,sw,fillOpacity)=>{
+    const r=document.createElementNS(NS,'rect');
+    r.setAttribute('x',b[0]); r.setAttribute('y',b[1]);
+    r.setAttribute('width',Math.max(1.5,b[2]-b[0])); r.setAttribute('height',Math.max(1.5,b[3]-b[1]));
+    r.setAttribute('fill',stroke); r.setAttribute('fill-opacity',fillOpacity);
+    r.setAttribute('stroke',stroke); r.setAttribute('stroke-width',sw);
+    return r;
+  };
+  // white halo first so coloured border stays readable on top of ink / paper
+  if(o.halo){
+    const h=mk('#ffffff',o.halo,0);
+    h.setAttribute('stroke-opacity',.92); h.setAttribute('pointer-events','none');
+    g.appendChild(h);
+  }
+  const r=mk(color,o.sw==null?1.25:o.sw,o.fill==null?.05:o.fill);
+  if(o.dash) r.setAttribute('stroke-dasharray',o.dash);
+  if(o.opacity!=null) r.setAttribute('stroke-opacity',o.opacity);
+  if(o.sel){r.setAttribute('fill-opacity',.22); r.setAttribute('stroke-width',Math.max(3.2,o.sw||1.25)); r.setAttribute('stroke-dasharray','none');}
+  g.appendChild(r);
+  if(o.i>=0) g.addEventListener('click',ev=>{ev.stopPropagation(); sel={i:o.i}; renderPages();});
+  return g;
+}
+function drawOverlay(){
+  const p=page(), svg=$('overlay');
+  svg.setAttribute('viewBox',`0 0 ${p.pdf_size[0]} ${p.pdf_size[1]}`); svg.replaceChildren();
+  if(S.blocks) p.blocks.forEach((b,i)=>svg.appendChild(rectEl(b.bbox,'#b16824',{i:-1,sw:1.1,dash:'5 3',fill:.025,halo:0,sel:false})));
+  // old symbols: type-coloured, thin dashed + white halo (visible, but clearly thinner than new)
+  if(S.base) p.symbols.forEach((s,i)=>{ if(s.origin==='base') svg.appendChild(rectEl(s.bbox,col(s.type),{i,sw:1.45,dash:'4 2.5',fill:.035,halo:3.0,opacity:.88,sel:sel&&sel.i===i})); });
+  // V4 additions: same type colour, thick solid + stronger white halo
+  if(S.new) p.symbols.forEach((s,i)=>{ if(s.origin!=='base') svg.appendChild(rectEl(s.bbox,col(s.type),{i,sw:2.7,fill:.12,halo:5.2,sel:sel&&sel.i===i})); });
+  svg.onclick=ev=>{ if(ev.target===svg){sel=null;renderPages();} };
+}
+function buildLegend(){
+  const ts=Object.keys(D.summary.type_counts).sort((a,b)=>D.summary.type_counts[b]-D.summary.type_counts[a]);
+  $('legendline').innerHTML=
+    `<span><i style="border-color:#64748b;border-top-style:dashed"></i>旧符号 baseline（<b>类型色·细虚线</b>）</span>`+
+    `<span><i style="border-color:#b91c1c"></i><b>V4 新增</b>（<b>类型色·粗实线</b>）</span>`+
+    `<span><i style="border-color:#b16824;border-top-style:dashed"></i>手写块</span>`+
+    `<span class="legtypes"><b>颜色 = 类型：</b>`+ts.map(t=>`<b style="color:${col(t)};border-bottom:2px solid ${col(t)}">${esc(t)}</b>`).join(' ')+`</span>`;
+}
+
+function originTag(s){
+  if(s.origin==='base') return `<span class="tag">baseline</span> <span class="tag ${esc(s.source||'')}">${esc(s.source||'')}</span>`;
+  if(s.origin==='v3') return `<span class="tag new">V4 新增</span> <span class="tag ctx">V3 自动 · rconf≥.999</span>`;
+  return `<span class="tag new">V4 新增</span> <span class="tag ctx">context-Jev 复核</span>`;
+}
+function detailHtml(){
+  if(sel===null) return '';
+  const p=page(), s=p.symbols[sel.i];
+  let h=`<div class="ttl" style="color:${col(s.type)}">${esc(s.type)} ${originTag(s)}</div>`;
+  h+=`<div class="kv">conf <b>${s.conf}</b> · bbox <code>[${bboxText(s.bbox)}]</code><br>ids <code>${esc(idsText(s.ids))}</code>`;
+  if(s.origin==='base'){
+    if(s.jev) h+=`<br>Jev：${esc(s.jev.jev_choice)} · ${s.jev.jev_conf==null?'—':Number(s.jev.jev_conf).toFixed(3)} · ${esc(s.jev.jev_status)}`;
+    if(s.gate_restored) h+=`<br>gate 回补 → 进入 symbols`;
+  } else {
+    if(s.rconf!=null) h+=`<br>重训 rconf <b>${s.rconf}</b> · 旧 gate <b>${s.gate}</b> · 旧 p(${esc(s.type)}) <b>${s.p}</b> · 旧 top <b>${esc(s.top||'')}</b> · cat <b>${esc(s.cat||'')}</b>`;
+    if(s.context_conf!=null) h+=`<br>context-Jev：choice <b>${esc(s.context_choice||'')}</b> · conf <b>${s.context_conf}</b>`;
+    if(s.context_note) h+=`<br>${esc(s.context_note)}`;
+    h+=`<br><span class="tag fixed">救回漏标 ${esc(s.ledger_fid||'—')}</span>`;
+  }
+  h+='</div>';
+  return h;
+}
+
+function renderPages(){
+  buildTypeChips(); buildPageList();
+  const p=page();
+  $('vtitle').textContent=`${p.sid} · PDF 第 ${p.page_num} 页 · 旧 ${p.n_base} → V4 ${p.n_v4}（+${p.n_new}）`;
+  $('topline').innerHTML=`审计漏 ${p.n_ledger} / 救回 ${p.n_fixed}`;
+  $('paper').src=S.paper?p.paper:''; $('paper').style.display=S.paper?'':'none';
+  $('ink').src=p.ink; $('ink').style.display=S.ink?'':'none';
+  drawOverlay();
+  const tc=Object.entries(Object.fromEntries(Object.entries(p.symbols.reduce((a,s)=>{a[s.type]=(a[s.type]||0)+1;return a;},{})))).sort((a,b)=>b[1]-a[1]).map(([t,v])=>`<span class="tag" style="border-color:${col(t)}88;background:${col(t)}12"><span style="color:${col(t)};font-weight:650">${esc(t)}</span> ${v}</span>`).join('');
+  $('pageinfo').innerHTML=`<h3>${p.sid} <span class="tag">旧 ${p.n_base}</span> <span class="tag new">+${p.n_new} 新增</span> <span class="tag">V4 ${p.n_v4}</span></h3><div class="kv">审计漏 <b>${p.n_ledger}</b> · 救回 <b>${p.n_fixed}</b> · 手写块 <b>${p.blocks.length}</b></div><div class="tags">${tc}</div>`;
+  $('detail').innerHTML=detailHtml();
+
+  const news=p.symbols.filter(s=>s.origin!=='base');
+  $('newcount').textContent=`(${news.length})`;
+  $('newlist').innerHTML=news.length?news.map(s=>`<div class="row ${sel&&sel.i===s.i?'sel':''}" data-i="${s.i}"><span class="sw" style="background:${col(s.type)}"></span><span class="grow" style="color:${col(s.type)};font-weight:650">${esc(s.type)} <span class="muted">${s.origin==='ctx'?'· ctx-Jev':'· V3'}</span></span><span class="num">${s.rconf!=null?s.rconf:''}</span></div>`).join(''):'<div class="empty">—</div>';
+  $('newlist').querySelectorAll('.row').forEach(r=>r.addEventListener('click',()=>{sel={i:+r.dataset.i};renderPages();}));
+
+  $('symcount').textContent=`(${p.symbols.length})`;
+  $('symlist').innerHTML=p.symbols.map(s=>`<div class="row ${sel&&sel.i===s.i?'sel':''}" data-i="${s.i}"><span class="sw" style="background:${col(s.type)}"></span><span class="grow" style="color:${col(s.type)};font-weight:650">${esc(s.type)} ${s.origin!=='base'?'· <b style="color:#b91c1c">新</b>':''}</span><span class="num">${Number(s.conf).toFixed(3)}</span></div>`).join('');
+  $('symlist').querySelectorAll('.row').forEach(r=>r.addEventListener('click',()=>{sel={i:+r.dataset.i};renderPages();}));
+
+  $('blkcount').textContent=`(${p.blocks.length})`;
+  $('blklist').innerHTML=p.blocks.length?p.blocks.map((b,i)=>`<div class="row"><span class="sw" style="background:#b16824"></span><span class="grow">手写块 #${i+1}</span><span class="num">${b.nstroke} 笔</span></div>`).join(''):'<div class="empty">—</div>';
+
+  for(const [k,id] of [['paper','tPaper'],['ink','tInk'],['base','tBase'],['new','tNew'],['blocks','tBlocks']]) $(id).checked=S[k];
+  $('zoom').textContent=$('frame').classList.contains('zoomed')?'缩小':'放大';
+}
+
+/* ---------- diff views ---------- */
+function cmpOptions(){
+  return D.options.map(o=>`<option value="${o.id}" ${o.id===cmp?'selected':''}>${esc(o.label)}（${o.n}）· V4仅 ${o.onlyV4} / 过去仅 ${o.pastOnly}</option>`).join('');
+}
+function buildDiffFilters(){
+  const types=Object.keys(D.summary.type_counts);
+  for(const pre of ['new','lost']){
+    const ts=$(pre+'TypeSel'), ps=$(pre+'PageSel');
+    if(!ts.options.length) ts.innerHTML='<option value="">全部类型</option>'+types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+    if(!ps.options.length) ps.innerHTML='<option value="">全部页</option>'+D.pages.map(p=>`<option value="${p.sid}">${p.sid} · p${p.page_num}</option>`).join('');
+    ts.value=diffF[pre].t; ps.value=diffF[pre].p; $(pre+'Search').value=diffF[pre].q;
+  }
+}
+function dcard(x, kind){
+  const extra=[];
+  if(kind==='new'){
+    if(x.ledger_fid) extra.push(`<span class="tag fixed">救回漏标 ${esc(x.ledger_fid)}</span>`);
+    if(x.rconf!=null) extra.push(`rconf ${x.rconf}`+(x.gate!=null?` · gate ${x.gate}`:'')+(x.p!=null?` · old p ${x.p}`:''));
+    if(x.context_conf!=null) extra.push(`ctx-Jev ${x.context_conf}`+(x.context_choice?` (${esc(x.context_choice)})`:''));
+  } else {
+    extra.push(`来自过去版本：${esc(cmp)} · conf ${x.conf}`);
+  }
+  return `<div class="dcard">
+    <img src="${esc(x.crop)}" loading="lazy" data-sid="${esc(x.sid)}" data-ids='${esc(JSON.stringify(x.ids))}'>
+    <div class="dcbody">
+      <div class="dctop"><span class="dctype" style="color:${col(x.type)}">${esc(x.type)}</span><span class="muted">${esc(x.sid)}</span>${kind==='new'?(x.origin==='ctx'?'<span class="tag ctx">ctx-Jev</span>':'<span class="tag new">V3 auto</span>'):''}</div>
+      <div class="dcmeta">ids [${esc(idsText(x.ids))}] · bbox [${bboxText(x.bbox)}]</div>
+      <div class="dcmeta">${extra.join(' · ')}</div>
+      <button class="btn gob" data-sid="${esc(x.sid)}" data-ids='${esc(JSON.stringify(x.ids))}'>去该页 →</button>
+    </div></div>`;
+}
+function diffRender(){
+  const d=D.diffs[cmp];
+  // sync selects
+  document.querySelectorAll('.cmpSel').forEach(s=>{s.innerHTML=cmpOptions(); s.value=cmp;});
+  buildDiffFilters();
+  $('tabNewN').textContent=d.onlyV4.length; $('tabLostN').textContent=d.pastOnly.length;
+
+  // new tab
+  let nl=d.onlyV4.filter(x=>(!diffF.new.t||x.type===diffF.new.t)&&(!diffF.new.p||x.sid===diffF.new.p)&&(!diffF.new.q||JSON.stringify(x).toLowerCase().includes(diffF.new.q.toLowerCase())||String(x.ledger_fid||'').toLowerCase().includes(diffF.new.q.toLowerCase())));
+  $('newSummary').innerHTML=`<b>V4 有 · 过去无 ${d.onlyV4.length}</b> ｜ 过去有 · V4 无 ${d.pastOnly.length} ｜ type 变化 ${d.typeChanged.length}`;
+  $('newGrid').innerHTML=nl.length?nl.map(x=>dcard(x,'new')).join(''):'<div class="empty">无匹配</div>';
+
+  // lost tab
+  let ll=d.pastOnly.filter(x=>(!diffF.lost.t||x.type===diffF.lost.t)&&(!diffF.lost.p||x.sid===diffF.lost.p)&&(!diffF.lost.q||JSON.stringify(x).toLowerCase().includes(diffF.lost.q.toLowerCase())));
+  $('lostSummary').innerHTML=`过去有 · V4 无 <b>${d.pastOnly.length}</b> ｜ V4 有 · 过去无 ${d.onlyV4.length} ｜ type 变化 ${d.typeChanged.length}`;
+  $('lostGrid').innerHTML=ll.length?ll.map(x=>dcard(x,'lost')).join(''):'<div class="empty">无匹配</div>';
+
+  // type-changed
+  if(d.typeChanged.length){
+    $('tchgBox').style.display='';
+    $('tchgTitle').textContent='type 变化 '+d.typeChanged.length;
+    $('tchgGrid').innerHTML=d.typeChanged.map(x=>`<div class="dcard"><img src="${esc(x.crop)}" loading="lazy" data-sid="${esc(x.sid)}"><div class="dcbody"><div class="dctop"><span class="dctype" style="color:${col(x.v4_type)}">${esc(x.v4_type)}</span><span class="muted">${esc(x.sid)}</span></div><div class="dcmeta">ids [${esc(idsText(x.ids))}]</div><div class="dcmeta">过去 ${esc(x.past_type)} → V4 ${esc(x.v4_type)}</div><button class="btn gob" data-sid="${esc(x.sid)}" data-ids='${esc(JSON.stringify(x.ids))}'>去该页 →</button></div></div>`).join('');
+  } else { $('tchgBox').style.display='none'; }
+  bindGob();
+}
+function bindGob(){
+  document.querySelectorAll('.gob, .dcard img').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const sid=el.dataset.sid; let ids=null; try{ids=JSON.parse(el.dataset.ids||'null')}catch(e){}
+      goPage(sid, ids);
+    });
+  });
+}
+function goPage(sid, ids){
+  const i=D.pages.findIndex(p=>p.sid===sid); if(i<0) return;
+  ix=i; sel=null;
+  if(ids && ids.length){
+    const want=[...ids].map(String).sort().join(',');
+    const s=D.pages[i].symbols.find(z=>[...z.ids].map(String).sort().join(',')===want);
+    if(s) sel={i:s.i};
+  }
+  setTab('pages'); window.scrollTo(0,0);
+}
+
+function setTab(t){ tab='pages'; renderPages(); }
+
+function buildSummaryTable(){
+  $('summaryTable').innerHTML=D.pages.map((p,i)=>`<tr class="clickable" data-i="${i}"><td class="l"><b>${p.sid}</b></td><td>${p.page_num}</td><td>${p.n_base}</td><td>${p.n_v4}</td><td>${p.n_new?'+'+p.n_new:'—'}</td><td>${p.n_ledger||''}</td><td>${p.n_fixed||''}</td><td>${p.n_new?'<span class="tag new">有新增</span>':''}</td><td><button class="btn">看页 →</button></td></tr>`).join('');
+  $('summaryTable').querySelectorAll('tr').forEach(r=>r.addEventListener('click',()=>{ix=+r.dataset.i;sel=null;setTab('pages');window.scrollTo(0,0);}));
+}
+
+function init(){
+  buildSummaryTable();
+  for(const [k,id] of [['paper','tPaper'],['ink','tInk'],['base','tBase'],['new','tNew'],['blocks','tBlocks']])
+    $(id).addEventListener('change',()=>{S[k]=$(id).checked; renderPages();});
+  $('onlyNewChk').addEventListener('change',()=>{onlyNew=$('onlyNewChk').checked; if(onlyNew&&page().n_new===0){const fi=D.pages.findIndex(p=>p.n_new>0); if(fi>=0){ix=fi;sel=null;}} renderPages();});
+  $('newOnlyBtn').addEventListener('click',()=>{S.base=false;S.blocks=false;S.new=true; renderPages();});
+  $('prev').addEventListener('click',()=>{ix=(ix-1+D.pages.length)%D.pages.length;sel=null;renderPages();});
+  $('next').addEventListener('click',()=>{ix=(ix+1)%D.pages.length;sel=null;renderPages();});
+  $('zoom').addEventListener('click',()=>{$('frame').classList.toggle('zoomed');renderPages();});
+  addEventListener('keydown',e=>{
+    if(e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if(e.key==='ArrowLeft') $('prev').click();
+    if(e.key==='ArrowRight') $('next').click();
+    if(e.key==='Escape'){sel=null;renderPages();}
+  });
+  renderPages();
+}
+init();
+</script>
+</body>
+</html>
